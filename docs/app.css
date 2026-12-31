@@ -13,7 +13,7 @@ main:focus-visible{outline:0}
 h1,h2,h3{font-weight:700;letter-spacing:-.01em;line-height:1.25;margin:0;text-wrap:pretty}
 h1{font-size:30px;line-height:1.18}h2{font-size:23px}h3{font-size:20px;line-height:1.3}
 
-.marca{padding:calc(14px + env(safe-area-inset-top)) 0 12px;border-bottom:1px solid var(--line)}
+.marca{padding:calc(14px + env(safe-area-inset-top)) 0 4px}
 .marca b{display:block;font-size:21px;line-height:1.25;letter-spacing:-.01em}
 .marca span{color:var(--soft);font-size:14px}
 .cotacoes{background:var(--pale)}

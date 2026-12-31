@@ -136,15 +136,15 @@ async function telaEdicao(data, vez) {
   const e = await carregarEdicao(data);
   if (vez !== pedido) return;
   const recente = data === edicoes[0].data;
-  const partes = [...e.secoes.map(s => [s.id, s.curto || s.nome]), ...(e.agenda?.length ? [['agenda', 'Agenda']] : [])];
-  const fichas = partes.map(([id, nome]) => el('button', { type: 'button', 'data-s': id, onclick: () => document.getElementById(`s-${id}`).scrollIntoView() }, nome));
+  const partes = [['inicio', 'Destaques'], ...e.secoes.map(s => [s.id, s.curto || s.nome]), ...(e.agenda?.length ? [['agenda', 'Agenda']] : [])];
+  const fichas = partes.map(([id, nome]) => el('button', { type: 'button', 'data-s': id, onclick: () => id === 'inicio' ? scrollTo(0, 0) : document.getElementById(`s-${id}`).scrollIntoView() }, nome));
   const atrasada = recente && data < hojeLocal();
   tela.replaceChildren(
     el('header', { class: 'marca' }, el('div', { class: 'in' }, el('b', {}, 'Canteiro de Notícias'), el('span', {}, `${porExtenso(data)}, ${e.hora}`))),
-    ...[atrasada && el('div', { class: 'faixa' }, el('div', { class: 'in' }, el('span', {}, `A edição de hoje ainda não saiu. Esta é a de ${curta(data)}.`))),
-      !recente && el('div', { class: 'faixa' }, el('div', { class: 'in' }, el('span', {}, 'Esta é uma edição anterior.'), el('a', { href: '#hoje' }, 'Ver a mais recente'))), convite(), cotacoes(e)].filter(Boolean),
-    el('div', { class: 'in' }, el('h1', { class: 'abertura' }, e.titulo), el('div', { class: 'essencial' }, el('p', { class: 'rot' }, 'O essencial de hoje'), el('ol', {}, e.essencial.map(d => destaque(d, e))))),
     el('div', { class: 'fichas' }, el('div', { role: 'group', 'aria-label': 'Ir para a seção' }, fichas)),
+    el('div', { id: 's-inicio' }, ...[atrasada && el('div', { class: 'faixa' }, el('div', { class: 'in' }, el('span', {}, `A edição de hoje ainda não saiu. Esta é a de ${curta(data)}.`))),
+      !recente && el('div', { class: 'faixa' }, el('div', { class: 'in' }, el('span', {}, 'Esta é uma edição anterior.'), el('a', { href: '#hoje' }, 'Ver a mais recente'))), convite(), cotacoes(e)].filter(Boolean),
+      el('div', { class: 'in' }, el('h1', { class: 'abertura' }, e.titulo), el('div', { class: 'essencial' }, el('p', { class: 'rot' }, 'O essencial de hoje'), el('ol', {}, e.essencial.map(d => destaque(d, e)))))),
     ...e.secoes.map(s => secao(s, data)),
     ...(e.agenda?.length ? [el('section', { id: 's-agenda', 'aria-label': 'Para ficar de olho' }, el('div', { class: 'in' }, titulo('agenda', 'Para ficar de olho'),
       e.agenda.map(a => el('article', { class: 'data' }, el('b', {}, a.quando), el('div', {}, el('p', {}, a.texto), el('p', { class: 'fontes' }, links(a.fontes)))))))] : []));
@@ -154,7 +154,7 @@ async function telaEdicao(data, vez) {
       else f.removeAttribute('aria-current');
     }
   }, { rootMargin: '-20% 0px -75% 0px' });
-  tela.querySelectorAll('section').forEach(s => observador.observe(s));
+  tela.querySelectorAll('#s-inicio, section').forEach(s => observador.observe(s));
 }
 
 const topo = (t, p) => el('header', { class: 'topo' }, el('div', { class: 'in' }, el('h1', {}, t), p && el('p', {}, p)));
@@ -215,7 +215,7 @@ async function abrir() {
 }
 
 addEventListener('hashchange', abrir);
-addEventListener('beforeinstallprompt', e => { e.preventDefault(); instalar = e; const c = tela.querySelector('.marca'); if (c && !tela.querySelector('.faixa .bt')) c.after(convite()); });
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); instalar = e; const c = tela.querySelector('.fichas'); if (c && !tela.querySelector('.faixa .bt')) c.after(convite()); });
 addEventListener('appinstalled', () => avisar('Aplicativo instalado'));
 // Ao voltar para o aplicativo, procura edição nova sem interromper a leitura à toa.
 document.addEventListener('visibilitychange', async () => {
