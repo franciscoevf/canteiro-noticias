@@ -18,7 +18,11 @@ for (const arq of fs.readdirSync(pasta).filter(a => /^\d{4}-\d{2}-\d{2}\.json$/.
   };
   if (e.data !== arq.slice(0, 10)) erro('a data não bate com o nome do arquivo');
   if (!texto(e.titulo) || !texto(e.hora)) erro('falta titulo ou hora');
-  if (!Array.isArray(e.essencial) || e.essencial.length !== 3 || !e.essencial.every(texto)) erro('"essencial" precisa de 3 frases');
+  if (!Array.isArray(e.essencial) || e.essencial.length !== 3) erro('"essencial" precisa de 3 destaques');
+  else {
+    const titulos = (e.secoes || []).flatMap(s => (s.itens || []).map(n => n.titulo));
+    for (const d of e.essencial) if (!texto(d?.texto) || !titulos.includes(d?.noticia)) erro(`destaque sem notícia correspondente: ${d?.texto}`);
+  }
   const ids = (e.secoes || []).map(s => s.id).join(',');
   if (ids !== 'ia,linkedin,obras,economia,cripto') erro(`seções fora do padrão: ${ids}`);
   for (const s of e.secoes || []) {
@@ -41,7 +45,7 @@ for (const arq of fs.readdirSync(pasta).filter(a => /^\d{4}-\d{2}-\d{2}\.json$/.
   }
   if (!Array.isArray(e.agenda) || e.agenda.length > 3) erro('"agenda" deve ter até 3 datas');
   else for (const a of e.agenda) { if (!texto(a.quando) || !texto(a.texto)) erro('data incompleta na agenda'); fontes(a.fontes, `agenda ${a.quando}`); }
-  const palavras = JSON.stringify(e, (k, v) => ['url', 'id', 'data', 'curto', 'valor'].includes(k) && typeof v !== 'object' && k !== 'valor' ? undefined : v)
+  const palavras = JSON.stringify(e, (k, v) => ['url', 'id', 'data', 'curto', 'valor', 'noticia'].includes(k) && typeof v !== 'object' && k !== 'valor' ? undefined : v)
     .replace(/"[a-z]+":/g, ' ').split(/[^\p{L}\p{N}.,$%°º]+/u).filter(p => /[\p{L}\p{N}]/u.test(p)).length;
   if (palavras > 1150) erro(`longa demais: ${palavras} palavras (máximo 1150)`);
   console.log(`${arq}: ${palavras} palavras, ${(e.secoes || []).reduce((t, s) => t + (s.itens?.length || 0), 0)} itens`);

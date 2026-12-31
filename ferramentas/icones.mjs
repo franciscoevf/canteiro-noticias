@@ -7,12 +7,10 @@ import { fileURLToPath } from 'node:url';
 const pasta = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'docs', 'icones');
 fs.mkdirSync(pasta, { recursive: true });
 const cor = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
-// Retângulos em uma grade de 100 x 100: prédio em forma de chip, com pinos e a peça içada.
+// Retângulos em uma grade de 100 x 100: uma página de jornal com manchete, foto e colunas.
 const pecas = [
-  ...[42, 52, 62, 72].flatMap(y => [[22, y, 56, 4, '#e6f0f1']]),
-  [30, 36, 40, 46, '#ffffff'], [60, 36, 10, 46, '#b4d0d5'], [36, 43, 28, 24, '#0d3b47'], [42, 48, 16, 14, '#ff6b4f'],
-  [38, 72, 5, 10, '#0d3b47'], [47.5, 72, 5, 10, '#0d3b47'], [57, 72, 5, 10, '#0d3b47'],
-  [28, 24, 44, 7, '#ff6b4f'], [49, 14, 2, 10, '#e6f0f1']
+  [26, 24, 48, 52, '#ffffff'], [32, 31, 36, 6, '#14202b'], [32, 42, 17, 15, '#1f5fbf'],
+  ...[42, 47.5, 53].map(y => [53, y, 15, 3, '#8b9aa5']), ...[62, 67.5].map(y => [32, y, 36, 3, '#8b9aa5'])
 ];
 function png(lado, escala, raio) {
   const S = 4, linhas = [];
@@ -25,7 +23,7 @@ function png(lado, escala, raio) {
         const dx = Math.max(raio - u, u - 100 + raio, 0), dy = Math.max(raio - v, v - 100 + raio, 0);
         if (raio && dx * dx + dy * dy > raio * raio) continue;
         const p = (u - 50) / escala + 50, q = (v - 50) / escala + 48;
-        let c = '#0d3b47';
+        let c = '#1f5fbf';
         for (const [px, py, w, h, k] of pecas) if (p >= px && p < px + w && q >= py && q < py + h) c = k;
         const [cr, cg, cb] = cor(c); r += cr; g += cg; b += cb; a++;
       }

@@ -18,11 +18,21 @@ function el(tag, props = {}, ...filhos) {
 }
 const desenho = s => { const t = document.createElement('template'); t.innerHTML = s; return t.content; }; // só desenhos fixos deste arquivo
 const ICONE = {
+  ir: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>',
   salvar: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"/></svg>',
   enviar: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="17" cy="6" r="2.5"/><circle cx="17" cy="18" r="2.5"/><path d="M8.3 10.8l6.4-3.5M8.3 13.2l6.4 3.5"/></svg>'
 };
-const FOGOS = '<g stroke-width="4" stroke-linecap="round" fill="none"><path stroke="#ff6b4f" d="M380 90v-34M380 110v34M370 100h-34M390 100h34M373 93l-24-24M387 93l24-24M373 107l-24 24M387 107l24 24"/><path stroke="#ffd9c9" d="M960 70v-24M960 86v24M952 78h-24M968 78h24M954 72l-17-17M966 72l17-17M954 84l-17 17M966 84l17 17"/></g>';
-const capa = fogos => `<svg viewBox="0 0 1200 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d3b47"/><stop offset="1" stop-color="#2b7482"/></linearGradient></defs><path fill="url(#ceu)" d="M0 0h1200v360H0z"/>${fogos ? FOGOS : ''}<path fill="#1f5f6d" d="M0 360V230h90v-40h80v60h70v-90h84v100h90v-50h86v50h260v-80h80v50h90v-90h96v70h80v-40h94v190z"/><path fill="#0a2b34" d="M0 360V290h140v-30h110v40h90v60zM860 360v-80h110v-40h110v50h120v70z"/><path fill="#ffd9c9" d="M160 278h12v12h-12zM190 278h12v12h-12zM220 278h12v12h-12zM160 304h12v12h-12zM220 304h12v12h-12zM990 258h12v12h-12zM1020 258h12v12h-12zM1050 258h12v12h-12zM990 286h12v12h-12zM1050 286h12v12h-12zM890 300h12v12h-12zM40 310h12v12h-12zM80 310h12v12h-12z"/><path fill="#e6f0f1" d="M500 200h180v160H500z"/><path fill="#b4d0d5" d="M640 200h40v160h-40z"/><path stroke="#e6f0f1" stroke-width="8" d="M476 225h24M476 255h24M476 285h24M476 315h24M680 225h24M680 255h24M680 285h24M680 315h24"/><path fill="#0d3b47" d="M530 230h90v80h-90z"/><path fill="#ff6b4f" d="M550 248h50v44h-50z"/><path stroke="#0d3b47" stroke-width="4" d="M575 310v50M545 310v50M605 310v50"/><path stroke="#ff6b4f" stroke-width="6" fill="none" d="M752 360V60M776 360V60M752 340l24-30-24-30 24-30-24-30 24-30-24-30 24-30-24-30 24-30M540 70h330M560 54h200M540 70l20-16M764 20l-200 34M764 20l100 50M764 20v40"/><path fill="#0a2b34" d="M832 70h40v34h-40z"/><path fill="#ffd9c9" d="M780 76h26v28h-26z"/><path stroke="#e6f0f1" stroke-width="3" fill="none" d="M590 70v64M590 134l-44 22M590 134l44 22"/><path fill="#ff6b4f" d="M534 156h112v18H534z"/></svg>`;
+// Um símbolo por assunto, para reconhecer a seção de relance.
+const SIMBOLO = Object.fromEntries(Object.entries({
+  ia: '<path d="M7 7h10v10H7zM10 10h4v4h-4zM9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/>',
+  linkedin: '<path d="M4 5h16v11h-8l-5 4v-4H4zM8 9h8M8 12h5"/>',
+  obras: '<path d="M3 18h18M5 18v-3a7 7 0 0 1 14 0v3M10 8.4V13M14 8.4V13M10 8.3V6h4v2.3"/>',
+  economia: '<path d="M4 4v16h16M7 15l4-4 3 3 6-7M16 7h4v4"/>',
+  cripto: '<circle cx="12" cy="12" r="9"/><path d="M9.5 8h4a2 2 0 0 1 0 4h-4zM9.5 12h4.5a2 2 0 0 1 0 4H9.5zM11 6v2M11 16v2"/>',
+  agenda: '<path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M8 14h3M8 17h6"/>'
+}).map(([k, v]) => [k, `<svg viewBox="0 0 24 24" aria-hidden="true">${v}</svg>`]));
+const simbolo = id => el('span', { class: 'sim' }, SIMBOLO[id] ? desenho(SIMBOLO[id]) : null);
+const titulo = (id, nome) => el('div', { class: 'tit' }, simbolo(id), el('h2', {}, nome));
 
 const comoData = d => { const [a, m, dia] = d.split('-').map(Number); return new Date(a, m - 1, dia); };
 const porExtenso = d => { const s = comoData(d).toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }); return s[0].toUpperCase() + s.slice(1); };
@@ -60,13 +70,13 @@ async function enviar(n) {
   } catch (e) { if (e.name !== 'AbortError') avisar('Não foi possível compartilhar'); }
 }
 
-function cartao(n, comOrigem, aoMudar) {
+function cartao(n, comOrigem, aoMudar, ancora) {
   const b = el('button', { class: 'ic', type: 'button', 'aria-pressed': salvas.tem(n.id), 'aria-label': `Salvar: ${n.titulo}` }, desenho(ICONE.salvar));
   b.addEventListener('click', () => { b.setAttribute('aria-pressed', salvas.alternar(n)); aoMudar?.(); });
-  return el('article', {},
+  return el('article', { id: ancora, tabindex: ancora && '-1' },
     comOrigem && el('p', { class: 'de' }, `${n.secao}, edição de ${curta(n.data)}`),
     el('h3', {}, n.titulo), el('p', {}, n.texto),
-    n.impacto && el('p', {}, el('strong', {}, `${n.impacto.rotulo}: `), n.impacto.texto),
+    n.impacto && el('p', { class: 'efeito' }, el('strong', {}, n.impacto.rotulo), n.impacto.texto[0].toUpperCase() + n.impacto.texto.slice(1)),
     el('div', { class: 'linha' }, el('p', { class: 'fontes' }, n.quando ? `${n.quando} ` : null, links(n.fontes)), b,
       el('button', { class: 'ic', type: 'button', 'aria-label': `Compartilhar: ${n.titulo}`, onclick: () => enviar(n) }, desenho(ICONE.enviar))));
 }
@@ -79,12 +89,40 @@ function grafico(g) {
 }
 
 function secao(s, data) {
-  return el('section', { id: `s-${s.id}`, 'aria-label': s.nome }, el('div', { class: 'in' }, el('h2', {}, s.nome),
+  return el('section', { id: `s-${s.id}`, 'aria-label': s.nome }, el('div', { class: 'in' }, titulo(s.id, s.nome),
     s.indicadores && el('div', { class: 'numeros' }, s.indicadores.map(i => el('div', {}, el('span', {}, i.nome), el('b', {}, i.valor), el('i', {}, i.detalhe)))),
     s.nota && el('p', { class: 'nota' }, s.nota.texto ? `${s.nota.texto} ` : null, links(s.nota.fontes)),
     s.grafico && grafico(s.grafico),
-    s.itens.map(n => cartao(noticia(n, s.nome, data))),
+    s.itens.map((n, i) => cartao(noticia(n, s.nome, data), false, null, `n-${s.id}-${i}`)),
     s.rodape && el('p', { class: 'nota' }, `${s.rodape.texto} `, links(s.rodape.fontes))));
+}
+
+// Cada destaque abre a notícia completa nesta mesma tela e mostra as fontes dela.
+function destaque(d, e) {
+  for (const s of e.secoes) {
+    const i = s.itens.findIndex(n => n.titulo === d.noticia);
+    if (i < 0) continue;
+    return el('li', {},
+      el('button', { class: 'ir', type: 'button', onclick: () => abrirNoticia(`n-${s.id}-${i}`) }, simbolo(s.id), el('span', {}, el('small', {}, s.curto || s.nome), el('strong', {}, d.texto)), desenho(ICONE.ir)),
+      el('p', { class: 'fontes', style: 'margin:0' }, 'Fonte: ', links(s.itens[i].fontes)));
+  }
+  return el('li', {}, el('strong', {}, d.texto));
+}
+function abrirNoticia(id) {
+  const a = document.getElementById(id);
+  tela.querySelector('.alvo')?.classList.remove('alvo');
+  a.classList.add('alvo');
+  history.pushState({ noticia: id }, ''); // o botão voltar do Android retorna aos destaques
+  a.focus({ preventScroll: true });
+  a.scrollIntoView();
+}
+
+function cotacoes(e) {
+  const l = e.secoes.flatMap(s => s.id === 'economia' ? s.indicadores || [] : s.id === 'cripto' ? (s.indicadores || []).slice(0, 2) : []);
+  return l.length ? el('div', { class: 'cotacoes' }, el('ul', { 'aria-label': 'Cotações', tabindex: '0' }, l.map(i => {
+    const v = i.detalhe.match(/[+−-]\d+(?:,\d+)?%/)?.[0], dia = i.detalhe.match(/\d{1,2}\/\d{1,2}/)?.[0];
+    return el('li', {}, el('span', {}, i.nome), el('b', {}, i.valor), v ? el('span', { class: v[0] === '+' ? 'sobe' : 'cai' }, v) : null, dia ? `${v ? ' ' : ''}em ${dia}` : null);
+  }))) : null;
 }
 
 function convite() {
@@ -99,16 +137,16 @@ async function telaEdicao(data, vez) {
   if (vez !== pedido) return;
   const recente = data === edicoes[0].data;
   const partes = [...e.secoes.map(s => [s.id, s.curto || s.nome]), ...(e.agenda?.length ? [['agenda', 'Agenda']] : [])];
-  const fichas = partes.map(([id, nome]) => el('button', { type: 'button', 'data-s': id, onclick: () => { document.documentElement.classList.add('suave'); document.getElementById(`s-${id}`).scrollIntoView(); } }, nome));
+  const fichas = partes.map(([id, nome]) => el('button', { type: 'button', 'data-s': id, onclick: () => document.getElementById(`s-${id}`).scrollIntoView() }, nome));
   const atrasada = recente && data < hojeLocal();
   tela.replaceChildren(
-    el('header', { class: 'capa' }, el('div', { class: 'in' }, el('p', {}, `${porExtenso(data)}, ${e.hora}`), el('h1', {}, e.titulo)), desenho(capa(/-(12-31|01-01)$/.test(data)))),
+    el('header', { class: 'marca' }, el('div', { class: 'in' }, el('b', {}, 'Canteiro de Notícias'), el('span', {}, `${porExtenso(data)}, ${e.hora}`))),
     ...[atrasada && el('div', { class: 'faixa' }, el('div', { class: 'in' }, el('span', {}, `A edição de hoje ainda não saiu. Esta é a de ${curta(data)}.`))),
-      !recente && el('div', { class: 'faixa' }, el('div', { class: 'in' }, el('span', {}, 'Esta é uma edição anterior.'), el('a', { href: '#hoje' }, 'Ver a mais recente'))), convite()].filter(Boolean),
-    el('div', { class: 'essencial' }, el('div', { class: 'in' }, el('h2', {}, 'O essencial de hoje'), el('ul', {}, e.essencial.map(t => el('li', {}, t))))),
+      !recente && el('div', { class: 'faixa' }, el('div', { class: 'in' }, el('span', {}, 'Esta é uma edição anterior.'), el('a', { href: '#hoje' }, 'Ver a mais recente'))), convite(), cotacoes(e)].filter(Boolean),
+    el('div', { class: 'in' }, el('h1', { class: 'abertura' }, e.titulo), el('div', { class: 'essencial' }, el('p', { class: 'rot' }, 'O essencial de hoje'), el('ol', {}, e.essencial.map(d => destaque(d, e))))),
     el('div', { class: 'fichas' }, el('div', { role: 'group', 'aria-label': 'Ir para a seção' }, fichas)),
     ...e.secoes.map(s => secao(s, data)),
-    ...(e.agenda?.length ? [el('section', { id: 's-agenda', 'aria-label': 'Para ficar de olho' }, el('div', { class: 'in' }, el('h2', {}, 'Para ficar de olho'),
+    ...(e.agenda?.length ? [el('section', { id: 's-agenda', 'aria-label': 'Para ficar de olho' }, el('div', { class: 'in' }, titulo('agenda', 'Para ficar de olho'),
       e.agenda.map(a => el('article', { class: 'data' }, el('b', {}, a.quando), el('div', {}, el('p', {}, a.texto), el('p', { class: 'fontes' }, links(a.fontes)))))))] : []));
   observador = new IntersectionObserver(v => {
     for (const x of v) if (x.isIntersecting) for (const f of fichas) {
@@ -153,7 +191,6 @@ function telaEdicoes() {
 async function abrir() {
   const vez = ++pedido, rota = location.hash.slice(1) || 'hoje', data = rota.match(/^edicao-(\d{4}-\d{2}-\d{2})$/)?.[1];
   observador?.disconnect();
-  document.documentElement.classList.remove('suave');
   const aba = data ? 'edicoes' : ['buscar', 'salvas', 'edicoes'].includes(rota) ? rota : 'hoje';
   document.querySelectorAll('#menu a').forEach(a => a.hash === `#${aba}` ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   try {
@@ -178,7 +215,7 @@ async function abrir() {
 }
 
 addEventListener('hashchange', abrir);
-addEventListener('beforeinstallprompt', e => { e.preventDefault(); instalar = e; const c = tela.querySelector('.capa'); if (c && !tela.querySelector('.faixa .bt')) c.after(convite()); });
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); instalar = e; const c = tela.querySelector('.marca'); if (c && !tela.querySelector('.faixa .bt')) c.after(convite()); });
 addEventListener('appinstalled', () => avisar('Aplicativo instalado'));
 // Ao voltar para o aplicativo, procura edição nova sem interromper a leitura à toa.
 document.addEventListener('visibilitychange', async () => {

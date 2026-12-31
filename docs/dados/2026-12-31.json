@@ -3,9 +3,18 @@
  "hora": "17h45",
  "titulo": "O ano fecha com tensão entre gigantes da IA",
  "essencial": [
-  "Musk diz ter resolvido a disputa com a Anthropic sobre o uso do Claude para melhorar o Grok.",
-  "A construção fechou 41.933 vagas formais em novembro, o pior resultado entre os setores.",
-  "O petróleo subiu mais de 5% durante o dia com o risco de ataque ao Irã, e o Fed sinaliza mais juros."
+  {
+   "texto": "Musk diz ter resolvido a disputa com a Anthropic sobre o uso do Claude para melhorar o Grok.",
+   "noticia": "SpaceX é acusada de treinar o Grok com o Claude"
+  },
+  {
+   "texto": "A construção fechou 41.933 vagas formais em novembro, o pior resultado entre os setores.",
+   "noticia": "Construção lidera o corte de vagas"
+  },
+  {
+   "texto": "O petróleo subiu mais de 5% durante o dia com o risco de novos ataques dos EUA ao Irã.",
+   "noticia": "Risco de ataque ao Irã faz o petróleo saltar"
+  }
  ],
  "secoes": [
   {
