@@ -1,0 +1,450 @@
+{
+ "data": "2026-12-31",
+ "hora": "17h45",
+ "titulo": "O ano fecha com tensão entre gigantes da IA",
+ "essencial": [
+  "Musk diz ter resolvido a disputa com a Anthropic sobre o uso do Claude para melhorar o Grok.",
+  "A construção fechou 41.933 vagas formais em novembro, o pior resultado entre os setores.",
+  "O petróleo subiu mais de 5% durante o dia com o risco de ataque ao Irã, e o Fed sinaliza mais juros."
+ ],
+ "secoes": [
+  {
+   "id": "ia",
+   "nome": "Inteligência artificial",
+   "curto": "IA",
+   "itens": [
+    {
+     "titulo": "SpaceX é acusada de treinar o Grok com o Claude",
+     "texto": "O New York Times relata que a SpaceX usou modelos da Anthropic por mais de um ano para melhorar o Grok. Musk chama o uso de microscópico; a Anthropic não respondeu à Reuters.",
+     "impacto": {
+      "rotulo": "Por que importa",
+      "texto": "usar respostas de um modelo para treinar outro (destilação) pode violar o contrato do fornecedor."
+     },
+     "quando": "31/12",
+     "fontes": [
+      {
+       "nome": "Reuters, via Claims Journal",
+       "url": "https://www.claimsjournal.com/news/national/2026/12/31/342098.htm"
+      }
+     ]
+    },
+    {
+     "titulo": "Novidade no roubo de código do Gemini: a demora no aviso",
+     "texto": "Um invasor copiou código de dois modelos Gemini 4 usando uma falha ligada à credencial de um funcionário. O Google não viu acesso a dados de clientes; a AP questiona a demora em avisar.",
+     "impacto": {
+      "rotulo": "Por que importa",
+      "texto": "a entrada foi por um ambiente de testes. Proteja os seus como a produção."
+     },
+     "quando": "30/12",
+     "fontes": [
+      {
+       "nome": "AP, via PBS",
+       "url": "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion"
+      },
+      {
+       "nome": "Google",
+       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      }
+     ]
+    },
+    {
+     "titulo": "Anthropic retira coleta de dados do Claude Desktop",
+     "texto": "Um teste antifraude coletou dados do aparelho em menos de 10% das contas pessoais do aplicativo. A empresa admite que o código era amplo demais, diz que não leu conversas e está apagando os dados.",
+     "impacto": {
+      "rotulo": "Por que importa",
+      "texto": "quem usa plano pessoal deve atualizar o aplicativo."
+     },
+     "quando": "Nota desta semana",
+     "fontes": [
+      {
+       "nome": "Anthropic",
+       "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      }
+     ]
+    },
+    {
+     "titulo": "Microsoft aposta em modelos próprios mais baratos",
+     "texto": "A empresa diz que seu modelo de código chega a 98% do desempenho do GPT-6.1 Sol por cerca de 40% do preço.",
+     "impacto": {
+      "rotulo": "Por que importa",
+      "texto": "ganha quem consegue trocar de modelo com facilidade. O número é da própria Microsoft."
+     },
+     "quando": "30/12",
+     "fontes": [
+      {
+       "nome": "Microsoft AI",
+       "url": "https://microsoft.ai/news/mai-2026-year-in-review/"
+      }
+     ]
+    },
+    {
+     "titulo": "Google pode igualar a Nvidia em volume de chips",
+     "texto": "Fontes anônimas disseram à Reuters que o Google espera produzir em 2027 quase tantos chips de IA quanto a Nvidia. A Alphabet não comentou.",
+     "impacto": {
+      "rotulo": "Por que importa",
+      "texto": "mais concorrência pode aliviar preço e fila na nuvem."
+     },
+     "quando": "30/12",
+     "fontes": [
+      {
+       "nome": "24/7 Wall St., via AOL",
+       "url": "https://www.aol.com/articles/google-now-expects-build-many-145239000.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "linkedin",
+   "nome": "IA no LinkedIn",
+   "curto": "LinkedIn",
+   "nota": {
+    "texto": "Cinco posts, todos em inglês. Interações vistas em 31/12.",
+    "fontes": []
+   },
+   "itens": [
+    {
+     "titulo": "Aaron Levie, CEO da Box",
+     "texto": "Para 2027, prevê cibersegurança no topo da pauta e vários agentes trabalhando em paralelo. O gargalo será avaliar resultados.",
+     "quando": "31/12, 209 reações",
+     "fontes": [
+      {
+       "nome": "Ver post",
+       "url": "https://www.linkedin.com/posts/boxaaron_here-are-a-few-thoughts-on-what-the-diffusion-activity-7544450579859718144-Skkj"
+      }
+     ]
+    },
+    {
+     "titulo": "Ethan Mollick, professor da Wharton",
+     "texto": "Os laboratórios decidem quem acessa modelos ainda não lançados, o que ele vê como problema para a ciência pública.",
+     "quando": "31/12, 256 reações",
+     "fontes": [
+      {
+       "nome": "Ver post",
+       "url": "https://www.linkedin.com/posts/emollick_access-to-frontier-models-is-going-to-be-activity-7544293152526848000-0UO2"
+      }
+     ]
+    },
+    {
+     "titulo": "Aaron Levie, sobre equipes de software",
+     "texto": "O gargalo saiu da programação e foi para o planejamento e a entrega segura.",
+     "quando": "29/12, 973 reações",
+     "fontes": [
+      {
+       "nome": "Ver post",
+       "url": "https://www.linkedin.com/posts/boxaaron_been-in-software-for-25-years-and-in-less-activity-7543708972541935616-Bj4H"
+      }
+     ]
+    },
+    {
+     "titulo": "Ethan Mollick, sobre conselhos de empresas",
+     "texto": "Os deveres legais dos conselheiros ainda vão exigir que eles tenham seus próprios agentes de IA.",
+     "quando": "28/12, 711 reações",
+     "fontes": [
+      {
+       "nome": "Ver post",
+       "url": "https://www.linkedin.com/posts/emollick_at-some-point-the-legal-duties-of-boards-activity-7543229605374033920-5nAu"
+      }
+     ]
+    },
+    {
+     "titulo": "Satya Nadella, CEO da Microsoft",
+     "texto": "Compara o momento da IA ao Renascimento e pede que a autoridade continue com as pessoas.",
+     "quando": "27/12, 9.474 reações: o mais popular desta lista",
+     "fontes": [
+      {
+       "nome": "Ver post",
+       "url": "https://www.linkedin.com/posts/satyanadella_a-golden-age-for-the-living-ive-been-reading-activity-7542977093437964288-cA8a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "obras",
+   "nome": "Construção civil",
+   "curto": "Construção",
+   "grafico": {
+    "titulo": "Saldo de vagas formais em novembro",
+    "barras": [
+     {
+      "nome": "Construção",
+      "valor": -41933,
+      "rotulo": "−41.933",
+      "destaque": true
+     },
+     {
+      "nome": "Indústria",
+      "valor": -36691,
+      "rotulo": "−36.691"
+     },
+     {
+      "nome": "Agropecuária",
+      "valor": -19323,
+      "rotulo": "−19.323"
+     }
+    ],
+    "nota": "Setores que perderam vagas. Comércio (+55.969) e serviços (+29.232) contrataram."
+   },
+   "rodape": {
+    "texto": "Para reajustes: o último INCC-M, de 23/12, subiu 0,22% em dezembro e fechou 2026 em 6,78%.",
+    "fontes": [
+     {
+      "nome": "O Povo",
+      "url": "https://www.opovo.com.br/noticias/economia/2026/12/23/fgv-incc-m-desacelera-de-030-a-022-em-dezembro-e-encerra-2026-em-678.html"
+     }
+    ]
+   },
+   "itens": [
+    {
+     "titulo": "Construção lidera o corte de vagas",
+     "texto": "O setor teve a maior perda do mês, mas ainda soma 152.354 vagas no ano, segundo o Caged.",
+     "impacto": {
+      "rotulo": "Na prática",
+      "texto": "pode haver mais gente disponível no início de 2027. Confira por função na sua região."
+     },
+     "quando": "30/12",
+     "fontes": [
+      {
+       "nome": "Diário do Grande ABC",
+       "url": "https://www.dgabc.com.br/Noticia/4377041/brasil-perde-12-7-mil-vagas-formais-no-pior-novembro-desde-2020"
+      }
+     ]
+    },
+    {
+     "titulo": "Sobe o limite para obra pública sem licitação",
+     "texto": "Em 1º de janeiro, a dispensa para obras e serviços de engenharia passa de R$ 130.984,20 para R$ 137.634,36.",
+     "impacto": {
+      "rotulo": "Na prática",
+      "texto": "há um pouco mais de espaço para reformas e projetos pequenos com prefeituras."
+     },
+     "quando": "31/12",
+     "fontes": [
+      {
+       "nome": "O Fluminense",
+       "url": "https://ofluminense.com.br/limites-para-compras-publicas-sem-licitacao-mudam-em-janeiro/"
+      }
+     ]
+    },
+    {
+     "titulo": "Cobre dispara com tarifa dos Estados Unidos",
+     "texto": "Os EUA vão cobrar 15% sobre o cobre refinado importado a partir de 1º de janeiro. O preço americano chegou a subir 19% no dia.",
+     "impacto": {
+      "rotulo": "Na prática",
+      "texto": "fios e cabos podem encarecer aqui. Cheque a validade das cotações de elétrica."
+     },
+     "quando": "31/12",
+     "fontes": [
+      {
+       "nome": "Reuters, via Agência Brasil",
+       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "economia",
+   "nome": "Economia e mundo",
+   "curto": "Economia",
+   "indicadores": [
+    {
+     "nome": "Dólar",
+     "valor": "R$ 5,73",
+     "detalhe": "fechou 30/12, +0,92%"
+    },
+    {
+     "nome": "Ibovespa",
+     "valor": "168.104",
+     "detalhe": "fechou 30/12, −0,07%"
+    },
+    {
+     "nome": "Selic",
+     "valor": "13,75%",
+     "detalhe": "mantida em 9/12"
+    },
+    {
+     "nome": "Brent, março",
+     "valor": "US$ 84,32",
+     "detalhe": "fechou 30/12; perto de US$ 89 durante o dia 31"
+    }
+   ],
+   "nota": {
+    "texto": "",
+    "fontes": [
+     {
+      "nome": "Money Times",
+      "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-007-com-cautela-apos-ata-do-fed-e-acumula-alta-de-433-davs/"
+     },
+     {
+      "nome": "InvestNews",
+      "url": "https://investnews.com.br/economia/calendario-do-copom-2027-selic-juros/"
+     },
+     {
+      "nome": "AFP, via Breitbart",
+      "url": "https://www.breitbart.com/news/stocks-struggle-as-rocky-year-ends-oil-surges-on-iran-worries/"
+     }
+    ]
+   },
+   "itens": [
+    {
+     "titulo": "Fed indica que os juros americanos ainda sobem",
+     "texto": "Quase todos os dirigentes preveem novas altas. A taxa está entre 4% e 4,25%.",
+     "impacto": {
+      "rotulo": "Para o pequeno empresário",
+      "texto": "isso tende a sustentar o dólar. Revise custos como nuvem e APIs de IA."
+     },
+     "quando": "31/12",
+     "fontes": [
+      {
+       "nome": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
+      },
+      {
+       "nome": "Investing.com",
+       "url": "https://www.investing.com/news/economy-news/fed-hawkishness-iran-tensions-and-copper-tariffs--whats-moving-markets-5108496"
+      }
+     ]
+    },
+    {
+     "titulo": "Risco de ataque ao Irã faz o petróleo saltar",
+     "texto": "O New York Times relata que Trump avalia novos ataques de grande escala, sem decisão tomada.",
+     "impacto": {
+      "rotulo": "Para o pequeno empresário",
+      "texto": "diesel, frete e asfalto podem subir. Evite preço longo sem cláusula de reajuste."
+     },
+     "quando": "31/12",
+     "fontes": [
+      {
+       "nome": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Dívida pública chega a 83,6% do PIB",
+     "texto": "É o maior nível desde março de 2021, segundo o Banco Central.",
+     "impacto": {
+      "rotulo": "Para o pequeno empresário",
+      "texto": "dívida em alta pressiona os juros. Não conte com crédito barato no curto prazo."
+     },
+     "quando": "30/12",
+     "fontes": [
+      {
+       "nome": "Reuters, via Forbes Brasil",
+       "url": "https://forbes.com.br/forbes-money/2026/12/divida-publica-brasileira-sobe-para-836-do-pib-em-novembro-e-atinge-maior-nivel-desde-2021/"
+      }
+     ]
+    },
+    {
+     "titulo": "Emprego formal cai, mas desemprego é recorde de baixa",
+     "texto": "O país perdeu 12.751 vagas com carteira em novembro. Já o desemprego do IBGE, que inclui informais, caiu a 5%, o menor da série.",
+     "impacto": {
+      "rotulo": "Para o pequeno empresário",
+      "texto": "a demanda pode perder força, mas contratar segue difícil."
+     },
+     "quando": "30/12",
+     "fontes": [
+      {
+       "nome": "Money Times",
+       "url": "https://www.moneytimes.com.br/mercado-esperava-alta-mas-caged-mostra-fechamento-de-vagas-em-novembro-jcav/"
+      },
+      {
+       "nome": "SBT News",
+       "url": "https://sbtnews.sbt.com.br/noticia/economia/desemprego-cai-para-5-no-trimestre-ate-novembro-menor-taxa-da-historia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cripto",
+   "nome": "Criptomoedas",
+   "curto": "Cripto",
+   "indicadores": [
+    {
+     "nome": "Bitcoin",
+     "valor": "US$ 49.204",
+     "detalhe": "−1,49% no dia"
+    },
+    {
+     "nome": "Ethereum",
+     "valor": "US$ 1.587",
+     "detalhe": "−0,43% no dia"
+    },
+    {
+     "nome": "Solana",
+     "valor": "US$ 59,27",
+     "detalhe": "−1,79% no dia"
+    },
+    {
+     "nome": "XRP",
+     "valor": "US$ 0,739",
+     "detalhe": "−2,27% no dia"
+    }
+   ],
+   "nota": {
+    "texto": "Cotações de 31/12 às 17h42 de Brasília; variação desde 21h de ontem.",
+    "fontes": [
+     {
+      "nome": "Massive",
+      "url": "https://massive.com/quote/crypto"
+     }
+    ]
+   },
+   "itens": [
+    {
+     "titulo": "Bitcoin passa de US$ 51 mil e devolve o ganho",
+     "texto": "A moeda chegou a US$ 51.277 na madrugada e depois recuou. Em janeiro, valia quase US$ 97 mil.",
+     "quando": "31/12",
+     "fontes": [
+      {
+       "nome": "FXStreet",
+       "url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-ripple-relief-rebound-builds-strength-202612311053"
+      },
+      {
+       "nome": "crypto.news",
+       "url": "https://crypto.news/crypto-market-rally-bitcoin-zcash-quantum-upgrades/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quando": "1º jan",
+   "texto": "Salário mínimo passa de R$ 1.621 para R$ 1.743. Atualize orçamentos e folha.",
+   "fontes": [
+    {
+     "nome": "Exame",
+     "url": "https://exame.com/brasil/decreto-de-lula-oficializa-salario-minimo-de-r-1-743-para-2027/"
+    }
+   ]
+  },
+  {
+   "quando": "26 e 27 jan",
+   "texto": "Copom e Fed decidem juros nos mesmos dias.",
+   "fontes": [
+    {
+     "nome": "InvestNews",
+     "url": "https://investnews.com.br/economia/calendario-do-copom-2027-selic-juros/"
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
+    }
+   ]
+  },
+  {
+   "quando": "1º mar",
+   "texto": "Começa a cobrança da CBS, novo tributo federal sobre consumo, adiada de janeiro por acordo no STF. Falta a palavra final do plenário.",
+   "fontes": [
+    {
+     "nome": "Lefosse",
+     "url": "https://lefosse.com/noticias/alerta/stf-adia-cobranca-cbs-ibs-imposto-sel/"
+    }
+   ]
+  }
+ ]
+}
