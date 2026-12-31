@@ -4,7 +4,7 @@ import path from 'node:path';
 import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 
-const pasta = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'app', 'icones');
+const pasta = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'docs', 'icones');
 fs.mkdirSync(pasta, { recursive: true });
 const cor = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
 // Retângulos em uma grade de 100 x 100: prédio em forma de chip, com pinos e a peça içada.

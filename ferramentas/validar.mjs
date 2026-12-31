@@ -1,10 +1,10 @@
-// Confere todas as edições em app/dados e recria a lista app/dados/edicoes.json.
+// Confere todas as edições em docs/dados e recria a lista docs/dados/edicoes.json.
 // Uso: node ferramentas/validar.mjs   (sai com erro se algo estiver errado)
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const pasta = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'app', 'dados');
+const pasta = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'docs', 'dados');
 const erros = [], lista = [];
 const texto = v => typeof v === 'string' && v.trim().length > 0;
 
