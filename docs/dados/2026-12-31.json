@@ -1,18 +1,18 @@
 {
  "data": "2026-12-31",
- "hora": "17h45",
- "titulo": "O ano fecha com tensão entre gigantes da IA",
+ "hora": "19h50",
+ "titulo": "IA sob ataque e petróleo em alta na virada do ano",
  "essencial": [
   {
-   "texto": "Musk diz ter resolvido a disputa com a Anthropic sobre o uso do Claude para melhorar o Grok.",
-   "noticia": "SpaceX é acusada de treinar o Grok com o Claude"
+   "texto": "Depois do Google, a Anthropic também sofreu tentativa de invasão e diz que não foi comprometida.",
+   "noticia": "Anthropic também foi alvo de tentativa de invasão"
   },
   {
-   "texto": "A construção fechou 41.933 vagas formais em novembro, o pior resultado entre os setores.",
-   "noticia": "Construção lidera o corte de vagas"
+   "texto": "A partir de 1º de janeiro, acaba o fator de ajuste que podia reduzir o INSS de obra de pessoa física.",
+   "noticia": "Receita acaba com redutor do INSS em obra de pessoa física"
   },
   {
-   "texto": "O petróleo subiu mais de 5% durante o dia com o risco de novos ataques dos EUA ao Irã.",
+   "texto": "O petróleo Brent fechou o ano a US$ 90,33, alta de 7,13% no dia, com o risco de ataque dos EUA ao Irã.",
    "noticia": "Risco de ataque ao Irã faz o petróleo saltar"
   }
  ],
@@ -23,32 +23,17 @@
    "curto": "IA",
    "itens": [
     {
-     "titulo": "SpaceX é acusada de treinar o Grok com o Claude",
-     "texto": "O New York Times relata que a SpaceX usou modelos da Anthropic por mais de um ano para melhorar o Grok. Musk chama o uso de microscópico; a Anthropic não respondeu à Reuters.",
+     "titulo": "Anthropic também foi alvo de tentativa de invasão",
+     "texto": "Uma fonte disse à Reuters que nada foi levado, e o presidente da empresa, Dario Amodei, admite que há sorte em escapar. Dias antes, um invasor copiou código de dois modelos Gemini 4 em um ambiente de testes do Google.",
      "impacto": {
       "rotulo": "Por que importa",
-      "texto": "usar respostas de um modelo para treinar outro (destilação) pode violar o contrato do fornecedor."
-     },
-     "quando": "31/12",
-     "fontes": [
-      {
-       "nome": "Reuters, via Claims Journal",
-       "url": "https://www.claimsjournal.com/news/national/2026/12/31/342098.htm"
-      }
-     ]
-    },
-    {
-     "titulo": "Novidade no roubo de código do Gemini: a demora no aviso",
-     "texto": "Um invasor copiou código de dois modelos Gemini 4 usando uma falha ligada à credencial de um funcionário. O Google não viu acesso a dados de clientes; a AP questiona a demora em avisar.",
-     "impacto": {
-      "rotulo": "Por que importa",
-      "texto": "a entrada foi por um ambiente de testes. Proteja os seus como a produção."
+      "texto": "laboratórios de IA viraram alvo. Proteja credenciais e ambientes de teste como os de produção."
      },
      "quando": "30/12",
      "fontes": [
       {
-       "nome": "AP, via PBS",
-       "url": "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion"
+       "nome": "Reuters, via Investing.com",
+       "url": "https://www.investing.com/news/stock-market-news/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-5107714"
       },
       {
        "nome": "Google",
@@ -57,17 +42,40 @@
      ]
     },
     {
-     "titulo": "Anthropic retira coleta de dados do Claude Desktop",
-     "texto": "Um teste antifraude coletou dados do aparelho em menos de 10% das contas pessoais do aplicativo. A empresa admite que o código era amplo demais, diz que não leu conversas e está apagando os dados.",
+     "titulo": "EUA endurecem venda de chips de IA à China",
+     "texto": "Trump disse que não vai assinar nem vetar o projeto, que assim vira lei em 1º de janeiro. O texto barra os chips Blackwell, da Nvidia, e exige proteção contra desvios; a China promete reagir.",
      "impacto": {
       "rotulo": "Por que importa",
-      "texto": "quem usa plano pessoal deve atualizar o aplicativo."
+      "texto": "uma retaliação com terras raras pode afetar o preço e a oferta de equipamentos."
      },
-     "quando": "Nota desta semana",
+     "quando": "vale em 1º/1",
      "fontes": [
       {
-       "nome": "Anthropic",
-       "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+       "nome": "PBS",
+       "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+      },
+      {
+       "nome": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Musk diz que disputa sobre uso do Claude acabou",
+     "texto": "O New York Times relatou que a SpaceX usou o Claude, da Anthropic, para melhorar o Grok. Musk diz que o volume foi irrelevante e que o acesso, cortado por alguns dias, voltou; é a versão dele.",
+     "impacto": {
+      "rotulo": "Por que importa",
+      "texto": "usar respostas de um modelo para treinar outro (destilação) pode violar o contrato do fornecedor."
+     },
+     "quando": "31/12",
+     "fontes": [
+      {
+       "nome": "The Hill",
+       "url": "https://thehill.com/business/6309133-musk-says-spacex-anthropic-dispute-resolved-after-cut-off/"
+      },
+      {
+       "nome": "Reuters, via Claims Journal",
+       "url": "https://www.claimsjournal.com/news/national/2026/12/31/342098.htm"
       }
      ]
     },
@@ -108,7 +116,7 @@
    "nome": "IA no LinkedIn",
    "curto": "LinkedIn",
    "nota": {
-    "texto": "Só um post dos últimos 7 dias mostrou um uso prático de IA, com tarefa e resultado.",
+    "texto": "Só um post dos últimos 7 dias passou no critério, com tarefa e resultado.",
     "fontes": []
    },
    "itens": [
@@ -119,7 +127,7 @@
       "rotulo": "Como aplicar",
       "texto": "Peça à IA para comparar cronogramas previstos e realizados de obras antigas e apontar onde suas estimativas erram. Confira uma amostra à mão."
      },
-     "quando": "28/12, 252 reações",
+     "quando": "28/12",
      "fontes": [
       {
        "nome": "Ver post",
@@ -166,6 +174,25 @@
    },
    "itens": [
     {
+     "titulo": "Receita acaba com redutor do INSS em obra de pessoa física",
+     "texto": "Deixa de valer o fator de ajuste, que dava a obra por regularizada quando o declarado chegava a 50% da mão de obra apurada (até 350 m²) ou 70% (maiores). A isenção até 70 m² continua.",
+     "impacto": {
+      "rotulo": "Na prática",
+      "texto": "revise o custo de regularização nos orçamentos para pessoa física; o valor a pagar pode subir."
+     },
+     "quando": "30/12",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-extingue-fator-de-ajuste-para-regularizacao-de-obras-de-construcao-civil"
+      },
+      {
+       "nome": "Atlas Público",
+       "url": "https://atlaspublico.com.br/noticias/receita-federal-extingue-fator-de-ajuste-na-regularizacao-116201"
+      }
+     ]
+    },
+    {
      "titulo": "Construção lidera o corte de vagas",
      "texto": "O setor teve a maior perda do mês, mas ainda soma 152.354 vagas no ano, segundo o Caged.",
      "impacto": {
@@ -182,7 +209,7 @@
     },
     {
      "titulo": "Sobe o limite para obra pública sem licitação",
-     "texto": "Em 1º de janeiro, a dispensa para obras e serviços de engenharia passa de R$ 130.984,20 para R$ 137.634,36.",
+     "texto": "Portaria do Ministério da Gestão eleva, a partir de 1º de janeiro, a dispensa para obras e serviços de engenharia de R$ 130.984,20 para R$ 137.634,36.",
      "impacto": {
       "rotulo": "Na prática",
       "texto": "há um pouco mais de espaço para reformas e projetos pequenos com prefeituras."
@@ -197,13 +224,17 @@
     },
     {
      "titulo": "Cobre dispara com tarifa dos Estados Unidos",
-     "texto": "Os EUA vão cobrar 15% sobre o cobre refinado importado a partir de 1º de janeiro. O preço americano chegou a subir 19% no dia.",
+     "texto": "Os EUA vão cobrar 15% sobre o cobre refinado importado a partir de 1º de janeiro, e 30% em 2028. Em Londres, o metal chegou a subir cerca de 8%.",
      "impacto": {
       "rotulo": "Na prática",
       "texto": "fios e cabos podem encarecer aqui. Cheque a validade das cotações de elétrica."
      },
      "quando": "31/12",
      "fontes": [
+      {
+       "nome": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+      },
       {
        "nome": "Reuters, via Agência Brasil",
        "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado"
@@ -230,12 +261,12 @@
     {
      "nome": "Selic",
      "valor": "13,75%",
-     "detalhe": "mantida em 9/12"
+     "detalhe": "mantida em 9/12, 0,00 p.p."
     },
     {
      "nome": "Brent, março",
-     "valor": "US$ 84,32",
-     "detalhe": "fechou 30/12; perto de US$ 89 durante o dia 31"
+     "valor": "US$ 90,33",
+     "detalhe": "fechou 31/12, +7,13%"
     }
    ],
    "nota": {
@@ -250,34 +281,15 @@
       "url": "https://investnews.com.br/economia/calendario-do-copom-2027-selic-juros/"
      },
      {
-      "nome": "AFP, via Breitbart",
-      "url": "https://www.breitbart.com/news/stocks-struggle-as-rocky-year-ends-oil-surges-on-iran-worries/"
+      "nome": "Gazeta do Povo",
+      "url": "https://www.gazetadopovo.com.br/economia/ameaca-de-nova-ofensiva-contra-o-ira-faz-petroleo-disparar-e-fechar-2026-com-brent-a-us-9033/"
      }
     ]
    },
    "itens": [
     {
-     "titulo": "Fed indica que os juros americanos ainda sobem",
-     "texto": "Quase todos os dirigentes preveem novas altas. A taxa está entre 4% e 4,25%.",
-     "impacto": {
-      "rotulo": "Para o pequeno empresário",
-      "texto": "isso tende a sustentar o dólar. Revise custos como nuvem e APIs de IA."
-     },
-     "quando": "31/12",
-     "fontes": [
-      {
-       "nome": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
-      },
-      {
-       "nome": "Investing.com",
-       "url": "https://www.investing.com/news/economy-news/fed-hawkishness-iran-tensions-and-copper-tariffs--whats-moving-markets-5108496"
-      }
-     ]
-    },
-    {
      "titulo": "Risco de ataque ao Irã faz o petróleo saltar",
-     "texto": "O New York Times relata que Trump avalia novos ataques de grande escala, sem decisão tomada.",
+     "texto": "O Brent disparou após o New York Times relatar que Trump avalia novos ataques de grande escala, sem decisão tomada. No ano, a alta foi de 48,4%.",
      "impacto": {
       "rotulo": "Para o pequeno empresário",
       "texto": "diesel, frete e asfalto podem subir. Evite preço longo sem cláusula de reajuste."
@@ -285,14 +297,33 @@
      "quando": "31/12",
      "fontes": [
       {
+       "nome": "Gazeta do Povo",
+       "url": "https://www.gazetadopovo.com.br/economia/ameaca-de-nova-ofensiva-contra-o-ira-faz-petroleo-disparar-e-fechar-2026-com-brent-a-us-9033/"
+      },
+      {
        "nome": "CNBC",
        "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
       }
      ]
     },
     {
+     "titulo": "Fed indica que os juros americanos ainda sobem",
+     "texto": "Na ata da última reunião, quase todos os dirigentes preveem novas altas. A taxa está entre 4% e 4,25%.",
+     "impacto": {
+      "rotulo": "Para o pequeno empresário",
+      "texto": "isso tende a sustentar o dólar. Revise custos como nuvem e APIs de IA."
+     },
+     "quando": "30/12",
+     "fontes": [
+      {
+       "nome": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+      }
+     ]
+    },
+    {
      "titulo": "Dívida pública chega a 83,6% do PIB",
-     "texto": "É o maior nível desde março de 2021, segundo o Banco Central.",
+     "texto": "É o maior nível desde março de 2021, segundo o Banco Central. Os juros são a principal pressão.",
      "impacto": {
       "rotulo": "Para o pequeno empresário",
       "texto": "dívida em alta pressiona os juros. Não conte com crédito barato no curto prazo."
@@ -302,6 +333,10 @@
       {
        "nome": "Reuters, via Forbes Brasil",
        "url": "https://forbes.com.br/forbes-money/2026/12/divida-publica-brasileira-sobe-para-836-do-pib-em-novembro-e-atinge-maior-nivel-desde-2021/"
+      },
+      {
+       "nome": "CNN Brasil",
+       "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/divida-bruta-brasileira-atinge-836-do-pib-em-novembro-segundo-bc/"
       }
      ]
     },
@@ -333,27 +368,27 @@
    "indicadores": [
     {
      "nome": "Bitcoin",
-     "valor": "US$ 49.204",
-     "detalhe": "−1,49% no dia"
+     "valor": "US$ 49.044",
+     "detalhe": "−1,81% no dia"
     },
     {
      "nome": "Ethereum",
-     "valor": "US$ 1.587",
-     "detalhe": "−0,43% no dia"
+     "valor": "US$ 1.579",
+     "detalhe": "−0,95% no dia"
     },
     {
      "nome": "Solana",
-     "valor": "US$ 59,27",
-     "detalhe": "−1,79% no dia"
+     "valor": "US$ 59,09",
+     "detalhe": "−2,09% no dia"
     },
     {
      "nome": "XRP",
-     "valor": "US$ 0,739",
-     "detalhe": "−2,27% no dia"
+     "valor": "US$ 0,737",
+     "detalhe": "−2,60% no dia"
     }
    ],
    "nota": {
-    "texto": "Cotações de 31/12 às 17h42 de Brasília; variação desde 21h de ontem.",
+    "texto": "Cotações de 31/12 às 15h45 de Brasília; variação desde 21h de 30/12.",
     "fontes": [
      {
       "nome": "Massive",
@@ -364,7 +399,7 @@
    "itens": [
     {
      "titulo": "Bitcoin passa de US$ 51 mil e devolve o ganho",
-     "texto": "A moeda chegou a US$ 51.277 na madrugada e depois recuou. Em janeiro, valia quase US$ 97 mil.",
+     "texto": "A moeda chegou a US$ 51.277 na madrugada e depois recuou. Mesmo com o repique, 2026 termina em forte queda.",
      "quando": "31/12",
      "fontes": [
       {
@@ -372,8 +407,8 @@
        "url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-ripple-relief-rebound-builds-strength-202612311053"
       },
       {
-       "nome": "crypto.news",
-       "url": "https://crypto.news/crypto-market-rally-bitcoin-zcash-quantum-upgrades/"
+       "nome": "Fortune",
+       "url": "https://fortune.com/article/price-of-bitcoin-12-31-2026/"
       }
      ]
     }
@@ -392,6 +427,20 @@
    ]
   },
   {
+   "quando": "4 jan",
+   "texto": "Começam as novas condições do Minha Casa, Minha Vida com FGTS, com juros menores em parte das faixas 3 e 4.",
+   "fontes": [
+    {
+     "nome": "InfoMoney",
+     "url": "https://www.infomoney.com.br/minhas-financas/mcmv-conselho-do-fgts-aprova-corte-de-juros-e-ampliacao-de-limites-de-financiamento/"
+    },
+    {
+     "nome": "Agência GBC",
+     "url": "https://agenciagbc.com/2026/12/30/mudancas-no-minha-casa-minha-vida-caixa-anuncia-reducao-de-juros-a-partir-de-janeiro-de-2027/"
+    }
+   ]
+  },
+  {
    "quando": "26 e 27 jan",
    "texto": "Copom e Fed decidem juros nos mesmos dias.",
    "fontes": [
@@ -402,16 +451,6 @@
     {
      "nome": "CNBC",
      "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
-    }
-   ]
-  },
-  {
-   "quando": "1º mar",
-   "texto": "Começa a cobrança da CBS, novo tributo federal sobre consumo, adiada de janeiro por acordo no STF. Falta a palavra final do plenário.",
-   "fontes": [
-    {
-     "nome": "Lefosse",
-     "url": "https://lefosse.com/noticias/alerta/stf-adia-cobranca-cbs-ibs-imposto-sel/"
     }
    ]
   }
