@@ -1,5 +1,5 @@
 /* Visual sempre claro. "light dark" avisa ao navegador que o modo escuro já foi tratado aqui, para ele não escurecer a página por conta própria. Não declare "light" em nenhum elemento: isso reativa o escurecimento. */
-:root{color-scheme:light dark;background:#fff;--bg:#fff;--sobre:#fff;--fundo:#e8eff8;--azul:#17498f;--gelo:#cfe0f8;--forte:#1f5fbf;--ink:#1b1f24;--soft:#5b636d;--pale:#f4f6f8;--line:#e1e5ea;--cor:#1f5fbf;--tom:#e9f0fb;--sobe:#0a7040;--cai:#b3261e;--barra:#b9c3cf}
+:root{color-scheme:light dark;background:#fff;--bg:#fff;--sobre:#fff;--fundo:#f1f2f4;--azul:#16324f;--gelo:#c6d3e1;--forte:#1f5fbf;--ink:#1b1f24;--soft:#5b636d;--pale:#f4f6f8;--line:#e1e5ea;--cor:#1f5fbf;--tom:#e9f0fb;--sobe:#0a7040;--cai:#b3261e;--barra:#b9c3cf}
 @media(prefers-color-scheme:dark){:root{background:#fff;color:#1b1f24}}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
@@ -76,7 +76,7 @@ input[type=search]{width:100%;min-height:50px;font:inherit;padding:0 16px;border
 .bt.leve{background:var(--tom);color:var(--cor)}
 /* O Samsung Internet escurece tudo, menos <canvas>. Neste modo a página usa as cores opostas e um canvas branco por cima as inverte
    de volta (mix-blend-mode), então o resultado é claro com ou sem escurecimento. Ao mudar uma cor em :root, mude a oposta aqui. */
-:root.inverso{color-scheme:dark;background:#171007;color:#e4e0db;--sobre:#000;--fundo:#171007;--bg:#000000;--ink:#e4e0db;--soft:#a49c92;--pale:#0b0907;--line:#1e1a15;--cor:#e0a040;--tom:#160f04;--sobe:#f58fbf;--cai:#4cd9e1;--barra:#463c30}
+:root.inverso{color-scheme:dark;background:#0e0d0b;color:#e4e0db;--sobre:#000;--fundo:#0e0d0b;--bg:#000000;--ink:#e4e0db;--soft:#a49c92;--pale:#0b0907;--line:#1e1a15;--cor:#e0a040;--tom:#160f04;--sobe:#f58fbf;--cai:#4cd9e1;--barra:#463c30}
 #camada{position:fixed;top:0;left:0;width:100vw;height:100vh;height:100lvh;z-index:99;pointer-events:none;mix-blend-mode:difference}
 
 #menu{position:fixed;inset:auto 0 0;z-index:102;display:grid;grid-template-columns:repeat(4,1fr);background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
@@ -94,15 +94,18 @@ input[type=search]{width:100%;min-height:50px;font:inherit;padding:0 16px;border
 .t-agenda{--forte:#a52a52;--cor:#a52a52;--tom:#fbe9ef}.inverso .t-agenda{--cor:#5ad5ad;--tom:#041610}
 
 /* Áreas em cor cheia. Ficam acima da camada (z-index 100 ou mais), com texto claro em fundo escuro, que o navegador não altera. */
-.marca,.capa,.topo{position:relative;z-index:100;background:var(--azul);color:#fff}
+.marca,.topo{position:relative;z-index:100;background:var(--azul);color:#fff}
 .marca span,.topo p{color:var(--gelo)}
 .fichas{z-index:101;background:var(--azul);border:0}
 .fichas button{color:var(--gelo)}
 .fichas div{padding-inline:16px}
 .fichas button[aria-current]{color:#fff;border-color:transparent;text-decoration:underline 3px;text-underline-offset:9px} /* sublinhado de texto: a borda seria escurecida */
-.capa{padding:18px 0 26px;border-radius:0 0 24px 24px}
-.capa .abertura{padding:0}
-.topo{border:0;border-radius:0 0 24px 24px;padding-bottom:22px}
+/* Manchete: destaca pela letra e pelo espaço, não pela cor. */
+.capa{background:var(--bg);padding:22px 0 24px;border-bottom:1px solid var(--line)}
+.capa .rot{color:var(--cai);font-size:14px;margin-bottom:6px}
+.capa .abertura{padding:0;font-size:33px;line-height:1.16}
+.abertura,h3,.ir strong,.lista b{font-family:"Noto Serif",Georgia,serif;letter-spacing:-.005em}
+.topo{border:0;padding-bottom:20px}
 .marca :focus-visible,.fichas :focus-visible,#menu :focus-visible{outline-color:#fff;outline-offset:-3px}
 .sim{position:relative;z-index:100;background:var(--forte);color:#fff}
 .bt:not(.leve){position:relative;z-index:100;background:#1f5fbf;color:#fff}
@@ -110,7 +113,7 @@ input[type=search]{width:100%;min-height:50px;font:inherit;padding:0 16px;border
 #menu a{color:var(--gelo);min-height:66px}
 #menu a svg{box-sizing:content-box;padding:4px 18px;border-radius:16px}
 #menu a[aria-current]{color:#fff}
-#menu a[aria-current] svg{background:#3d6fb4}
+#menu a[aria-current] svg{background:#35597d}
 
 /* Cartões */
 .in{padding-inline:16px}

@@ -1,5 +1,5 @@
 // Uso sem internet: tenta a rede por 4 segundos e, se falhar, usa a última cópia guardada.
-const NOME = 'noticias-v8';
+const NOME = 'noticias-v9';
 const BASE = ['./', 'index.html', 'app.css', 'app.js', 'manifest.webmanifest', 'icones/icone-192.png', 'dados/edicoes.json'];
 
 self.addEventListener('install', e => e.waitUntil((async () => {

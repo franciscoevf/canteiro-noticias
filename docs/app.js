@@ -161,7 +161,7 @@ async function telaEdicao(data, vez) {
   tela.replaceChildren(
     el('header', { class: 'marca' }, el('div', { class: 'in' }, el('b', {}, 'Canteiro de Notícias'), el('span', {}, `${porExtenso(data)}, ${e.hora}`))),
     el('div', { class: 'fichas' }, el('div', { role: 'group', 'aria-label': 'Ir para a seção' }, fichas)),
-    el('div', { id: 's-inicio' }, el('div', { class: 'capa' }, el('div', { class: 'in' }, el('h1', { class: 'abertura' }, e.titulo))), ...[atrasada && el('div', { class: 'faixa' }, el('div', { class: 'in' }, el('span', {}, `A edição de hoje ainda não saiu. Esta é a de ${curta(data)}.`))),
+    el('div', { id: 's-inicio' }, el('div', { class: 'capa' }, el('div', { class: 'in' }, el('p', { class: 'rot' }, 'Manchete do dia'), el('h1', { class: 'abertura' }, e.titulo))), ...[atrasada && el('div', { class: 'faixa' }, el('div', { class: 'in' }, el('span', {}, `A edição de hoje ainda não saiu. Esta é a de ${curta(data)}.`))),
       !recente && el('div', { class: 'faixa' }, el('div', { class: 'in' }, el('span', {}, 'Esta é uma edição anterior.'), el('a', { href: '#hoje' }, 'Ver a mais recente'))), convite(), cotacoes(e)].filter(Boolean),
       el('div', { class: 'in' }, el('div', { class: 'essencial' }, el('p', { class: 'rot' }, 'O essencial de hoje'), el('ol', {}, e.essencial.map(d => destaque(d, e)))))),
     ...e.secoes.map(s => secao(s, data)),
@@ -209,7 +209,7 @@ function telaEdicoes() {
       el('button', { class: 'bt leve', type: 'button', onclick: () => tom.mudar() }, 'Trocar o modo de cor')));
 }
 // Ajuda a descobrir problemas de aparelho. Só aparece na tela; nada é enviado.
-const VERSAO = 8; // o mesmo número do cache em sw.js
+const VERSAO = 9; // o mesmo número do cache em sw.js
 function sobre() {
   const u = navigator.userAgent, m = u.match(/(SamsungBrowser|EdgA?|OPR|Firefox)\/(\d+)/) || u.match(/(Chrome)\/(\d+)/);
   const nome = m ? `${{ SamsungBrowser: 'Samsung Internet', EdgA: 'Edge', Edg: 'Edge', OPR: 'Opera' }[m[1]] || m[1]} ${m[2]}` : 'navegador não identificado';
