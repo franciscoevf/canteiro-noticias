@@ -125,6 +125,22 @@ function cotacoes(e) {
   }))) : null;
 }
 
+// Alguns navegadores escurecem a página mesmo quando ela pede para não fazer isso.
+// "Deixar claro" inverte as cores de volta; a escolha fica guardada no aparelho.
+const tom = {
+  ler() { try { return localStorage.getItem('tom'); } catch { return null; } },
+  mudar(v) { try { localStorage.setItem('tom', v); } catch { /* vale só até fechar */ } this.aplicar(v); abrir(); },
+  aplicar(v = this.ler()) { document.documentElement.classList.toggle('desfazer-escuro', v === 'inverter'); }
+};
+tom.aplicar();
+function avisoTom() {
+  const suspeito = matchMedia('(prefers-color-scheme: dark)').matches || /SamsungBrowser/.test(navigator.userAgent);
+  if (!suspeito || tom.ler()) return null;
+  return el('div', { class: 'faixa' }, el('div', { class: 'in' }, el('span', {}, 'A tela está preta?'),
+    el('button', { class: 'bt', type: 'button', onclick: () => tom.mudar('inverter') }, 'Deixar clara'),
+    el('button', { class: 'bt leve', type: 'button', onclick: () => tom.mudar('normal') }, 'Está boa')));
+}
+
 function convite() {
   if (!instalar) return null;
   const f = el('div', { class: 'faixa' }, el('div', { class: 'in' }, el('span', {}, 'Instale no celular para abrir com um toque.'),
@@ -142,7 +158,7 @@ async function telaEdicao(data, vez) {
   tela.replaceChildren(
     el('header', { class: 'marca' }, el('div', { class: 'in' }, el('b', {}, 'Canteiro de Notícias'), el('span', {}, `${porExtenso(data)}, ${e.hora}`))),
     el('div', { class: 'fichas' }, el('div', { role: 'group', 'aria-label': 'Ir para a seção' }, fichas)),
-    el('div', { id: 's-inicio' }, ...[atrasada && el('div', { class: 'faixa' }, el('div', { class: 'in' }, el('span', {}, `A edição de hoje ainda não saiu. Esta é a de ${curta(data)}.`))),
+    el('div', { id: 's-inicio' }, ...[avisoTom(), atrasada && el('div', { class: 'faixa' }, el('div', { class: 'in' }, el('span', {}, `A edição de hoje ainda não saiu. Esta é a de ${curta(data)}.`))),
       !recente && el('div', { class: 'faixa' }, el('div', { class: 'in' }, el('span', {}, 'Esta é uma edição anterior.'), el('a', { href: '#hoje' }, 'Ver a mais recente'))), convite(), cotacoes(e)].filter(Boolean),
       el('div', { class: 'in' }, el('h1', { class: 'abertura' }, e.titulo), el('div', { class: 'essencial' }, el('p', { class: 'rot' }, 'O essencial de hoje'), el('ol', {}, e.essencial.map(d => destaque(d, e)))))),
     ...e.secoes.map(s => secao(s, data)),
@@ -186,10 +202,11 @@ function telaSalvas() {
 
 function telaEdicoes() {
   tela.replaceChildren(topo('Edições'), el('div', { class: 'in lista' }, edicoes.map(e => el('a', { href: `#edicao-${e.data}` }, el('span', {}, porExtenso(e.data)), el('b', {}, e.titulo)))),
-    el('p', { class: 'in nota' }, sobre()));
+    el('div', { class: 'in' }, el('p', { class: 'nota' }, sobre()),
+      el('button', { class: 'bt leve', type: 'button', onclick: () => tom.mudar(tom.ler() === 'inverter' ? 'normal' : 'inverter') }, 'Inverter claro e escuro')));
 }
 // Ajuda a descobrir problemas de aparelho. Só aparece na tela; nada é enviado.
-const VERSAO = 5; // o mesmo número do cache em sw.js
+const VERSAO = 6; // o mesmo número do cache em sw.js
 function sobre() {
   const u = navigator.userAgent, m = u.match(/(SamsungBrowser|EdgA?|OPR|Firefox)\/(\d+)/) || u.match(/(Chrome)\/(\d+)/);
   const nome = m ? `${{ SamsungBrowser: 'Samsung Internet', EdgA: 'Edge', Edg: 'Edge', OPR: 'Opera' }[m[1]] || m[1]} ${m[2]}` : 'navegador não identificado';
