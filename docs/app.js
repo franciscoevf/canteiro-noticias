@@ -31,7 +31,7 @@ const SIMBOLO = Object.fromEntries(Object.entries({
   cripto: '<circle cx="12" cy="12" r="9"/><path d="M9.5 8h4a2 2 0 0 1 0 4h-4zM9.5 12h4.5a2 2 0 0 1 0 4H9.5zM11 6v2M11 16v2"/>',
   agenda: '<path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M8 14h3M8 17h6"/>'
 }).map(([k, v]) => [k, `<svg viewBox="0 0 24 24" aria-hidden="true">${v}</svg>`]));
-const simbolo = id => el('span', { class: 'sim' }, SIMBOLO[id] ? desenho(SIMBOLO[id]) : null);
+const simbolo = id => el('span', { class: `sim t-${id}` }, SIMBOLO[id] ? desenho(SIMBOLO[id]) : null);
 const titulo = (id, nome) => el('div', { class: 'tit' }, simbolo(id), el('h2', {}, nome));
 
 const comoData = d => { const [a, m, dia] = d.split('-').map(Number); return new Date(a, m - 1, dia); };
@@ -89,7 +89,7 @@ function grafico(g) {
 }
 
 function secao(s, data) {
-  return el('section', { id: `s-${s.id}`, 'aria-label': s.nome }, el('div', { class: 'in' }, titulo(s.id, s.nome),
+  return el('section', { id: `s-${s.id}`, class: `t-${s.id}`, 'aria-label': s.nome }, el('div', { class: 'in' }, titulo(s.id, s.nome),
     s.indicadores && el('div', { class: 'numeros' }, s.indicadores.map(i => el('div', {}, el('span', {}, i.nome), el('b', {}, i.valor), el('i', {}, i.detalhe)))),
     s.nota && el('p', { class: 'nota' }, s.nota.texto ? `${s.nota.texto} ` : null, links(s.nota.fontes)),
     s.grafico && grafico(s.grafico),
@@ -102,7 +102,7 @@ function destaque(d, e) {
   for (const s of e.secoes) {
     const i = s.itens.findIndex(n => n.titulo === d.noticia);
     if (i < 0) continue;
-    return el('li', {},
+    return el('li', { class: `t-${s.id}` },
       el('button', { class: 'ir', type: 'button', onclick: () => abrirNoticia(`n-${s.id}-${i}`) }, simbolo(s.id), el('span', {}, el('small', {}, s.curto || s.nome), el('strong', {}, d.texto)), desenho(ICONE.ir)),
       el('p', { class: 'fontes', style: 'margin:0' }, 'Fonte: ', links(s.itens[i].fontes)));
   }
@@ -161,11 +161,11 @@ async function telaEdicao(data, vez) {
   tela.replaceChildren(
     el('header', { class: 'marca' }, el('div', { class: 'in' }, el('b', {}, 'Canteiro de Notícias'), el('span', {}, `${porExtenso(data)}, ${e.hora}`))),
     el('div', { class: 'fichas' }, el('div', { role: 'group', 'aria-label': 'Ir para a seção' }, fichas)),
-    el('div', { id: 's-inicio' }, ...[atrasada && el('div', { class: 'faixa' }, el('div', { class: 'in' }, el('span', {}, `A edição de hoje ainda não saiu. Esta é a de ${curta(data)}.`))),
+    el('div', { id: 's-inicio' }, el('div', { class: 'capa' }, el('div', { class: 'in' }, el('h1', { class: 'abertura' }, e.titulo))), ...[atrasada && el('div', { class: 'faixa' }, el('div', { class: 'in' }, el('span', {}, `A edição de hoje ainda não saiu. Esta é a de ${curta(data)}.`))),
       !recente && el('div', { class: 'faixa' }, el('div', { class: 'in' }, el('span', {}, 'Esta é uma edição anterior.'), el('a', { href: '#hoje' }, 'Ver a mais recente'))), convite(), cotacoes(e)].filter(Boolean),
-      el('div', { class: 'in' }, el('h1', { class: 'abertura' }, e.titulo), el('div', { class: 'essencial' }, el('p', { class: 'rot' }, 'O essencial de hoje'), el('ol', {}, e.essencial.map(d => destaque(d, e)))))),
+      el('div', { class: 'in' }, el('div', { class: 'essencial' }, el('p', { class: 'rot' }, 'O essencial de hoje'), el('ol', {}, e.essencial.map(d => destaque(d, e)))))),
     ...e.secoes.map(s => secao(s, data)),
-    ...(e.agenda?.length ? [el('section', { id: 's-agenda', 'aria-label': 'Para ficar de olho' }, el('div', { class: 'in' }, titulo('agenda', 'Para ficar de olho'),
+    ...(e.agenda?.length ? [el('section', { id: 's-agenda', class: 't-agenda', 'aria-label': 'Para ficar de olho' }, el('div', { class: 'in' }, titulo('agenda', 'Para ficar de olho'),
       e.agenda.map(a => el('article', { class: 'data' }, el('b', {}, a.quando), el('div', {}, el('p', {}, a.texto), el('p', { class: 'fontes' }, links(a.fontes)))))))] : []));
   observador = new IntersectionObserver(v => {
     for (const x of v) if (x.isIntersecting) for (const f of fichas) {
@@ -209,7 +209,7 @@ function telaEdicoes() {
       el('button', { class: 'bt leve', type: 'button', onclick: () => tom.mudar() }, 'Trocar o modo de cor')));
 }
 // Ajuda a descobrir problemas de aparelho. Só aparece na tela; nada é enviado.
-const VERSAO = 7; // o mesmo número do cache em sw.js
+const VERSAO = 8; // o mesmo número do cache em sw.js
 function sobre() {
   const u = navigator.userAgent, m = u.match(/(SamsungBrowser|EdgA?|OPR|Firefox)\/(\d+)/) || u.match(/(Chrome)\/(\d+)/);
   const nome = m ? `${{ SamsungBrowser: 'Samsung Internet', EdgA: 'Edge', Edg: 'Edge', OPR: 'Opera' }[m[1]] || m[1]} ${m[2]}` : 'navegador não identificado';
@@ -243,7 +243,7 @@ async function abrir() {
 }
 
 addEventListener('hashchange', abrir);
-addEventListener('beforeinstallprompt', e => { e.preventDefault(); instalar = e; const c = tela.querySelector('.fichas'); if (c && !tela.querySelector('.faixa .bt')) c.after(convite()); });
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); instalar = e; const c = tela.querySelector('.capa'); if (c && !tela.querySelector('.faixa .bt')) c.after(convite()); });
 addEventListener('appinstalled', () => avisar('Aplicativo instalado'));
 // Ao voltar para o aplicativo, procura edição nova sem interromper a leitura à toa.
 document.addEventListener('visibilitychange', async () => {
