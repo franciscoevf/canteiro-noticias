@@ -20,3 +20,7 @@ Cada destaque de `essencial` tem `texto` e `noticia` (o título exato da notíci
 ## Mudança no aplicativo
 
 Ao mudar a lista de arquivos em `docs/sw.js`, troque também `noticias-v1` por `noticias-v2`, e assim por diante.
+
+## Critério dos posts do LinkedIn
+
+Até 6 posts públicos dos últimos 7 dias. O post só entra se ensinar algo que o leitor possa usar ou testar: ferramenta em uso (qual, em que tarefa e como), resultado concreto, método que dá para copiar ou lição de quem implantou. Prioridade: (1) IA em obras, engenharia, planejamento, orçamento e BIM; (2) IA para criar software: agentes, programação, testes e custos; (3) IA na gestão de pequenas empresas. Fica de fora: frase motivacional, previsão genérica, opinião sem exemplo, propaganda sem demonstração, venda de curso, "comente EU QUERO" e número sem explicar como foi medido. Valem profissionais que mostram o próprio trabalho, não só nomes famosos; procure brasileiros primeiro. Cada item: nome e cargo no título; ferramenta, o que a pessoa fez e resultado no texto; e uma linha "Como aplicar". Avise quando o autor vende a ferramenta. Reações só desempatam. Não complete com post fraco ou antigo: entregue menos e diga quantos passaram. No arquivo da edição, "Como aplicar" vai em `impacto.rotulo` e é obrigatório.

@@ -32,7 +32,7 @@ for (const arq of fs.readdirSync(pasta).filter(a => /^\d{4}-\d{2}-\d{2}\.json$/.
     for (const n of s.itens) {
       if (!texto(n.titulo) || !texto(n.texto) || !texto(n.quando)) erro(`item incompleto em ${s.id}: ${n.titulo}`);
       if (n.impacto && (!texto(n.impacto.rotulo) || !texto(n.impacto.texto))) erro(`impacto incompleto: ${n.titulo}`);
-      if (['ia', 'obras', 'economia'].includes(s.id) && !n.impacto) erro(`falta impacto: ${n.titulo}`);
+      if (['ia', 'linkedin', 'obras', 'economia'].includes(s.id) && !n.impacto) erro(`falta impacto: ${n.titulo}`);
       if (titulos.has(n.titulo)) erro(`título repetido: ${n.titulo}`);
       titulos.add(n.titulo);
       fontes(n.fontes, `"${n.titulo}"`);

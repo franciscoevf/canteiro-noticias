@@ -108,62 +108,22 @@
    "nome": "IA no LinkedIn",
    "curto": "LinkedIn",
    "nota": {
-    "texto": "Cinco posts, todos em inglês. Interações vistas em 31/12.",
+    "texto": "Só um post dos últimos 7 dias mostrou um uso prático de IA, com tarefa e resultado.",
     "fontes": []
    },
    "itens": [
     {
-     "titulo": "Aaron Levie, CEO da Box",
-     "texto": "Para 2027, prevê cibersegurança no topo da pauta e vários agentes trabalhando em paralelo. O gargalo será avaliar resultados.",
-     "quando": "31/12, 209 reações",
+     "titulo": "Ethan Mollick, professor da Wharton: IA para conferir uma tese famosa",
+     "texto": "Pediu ao assistente de IA Astra que reunisse 32 gráficos do “Hype Cycle” da Gartner, com 1.061 pontos, e os comparasse com notícias e vagas de emprego. Segundo ele, nenhum ciclo completo apareceu.",
+     "impacto": {
+      "rotulo": "Como aplicar",
+      "texto": "Peça à IA para comparar cronogramas previstos e realizados de obras antigas e apontar onde suas estimativas erram. Confira uma amostra à mão."
+     },
+     "quando": "28/12, 252 reações",
      "fontes": [
       {
        "nome": "Ver post",
-       "url": "https://www.linkedin.com/posts/boxaaron_here-are-a-few-thoughts-on-what-the-diffusion-activity-7544450579859718144-Skkj"
-      }
-     ]
-    },
-    {
-     "titulo": "Ethan Mollick, professor da Wharton",
-     "texto": "Os laboratórios decidem quem acessa modelos ainda não lançados, o que ele vê como problema para a ciência pública.",
-     "quando": "31/12, 256 reações",
-     "fontes": [
-      {
-       "nome": "Ver post",
-       "url": "https://www.linkedin.com/posts/emollick_access-to-frontier-models-is-going-to-be-activity-7544293152526848000-0UO2"
-      }
-     ]
-    },
-    {
-     "titulo": "Aaron Levie, sobre equipes de software",
-     "texto": "O gargalo saiu da programação e foi para o planejamento e a entrega segura.",
-     "quando": "29/12, 973 reações",
-     "fontes": [
-      {
-       "nome": "Ver post",
-       "url": "https://www.linkedin.com/posts/boxaaron_been-in-software-for-25-years-and-in-less-activity-7543708972541935616-Bj4H"
-      }
-     ]
-    },
-    {
-     "titulo": "Ethan Mollick, sobre conselhos de empresas",
-     "texto": "Os deveres legais dos conselheiros ainda vão exigir que eles tenham seus próprios agentes de IA.",
-     "quando": "28/12, 711 reações",
-     "fontes": [
-      {
-       "nome": "Ver post",
-       "url": "https://www.linkedin.com/posts/emollick_at-some-point-the-legal-duties-of-boards-activity-7543229605374033920-5nAu"
-      }
-     ]
-    },
-    {
-     "titulo": "Satya Nadella, CEO da Microsoft",
-     "texto": "Compara o momento da IA ao Renascimento e pede que a autoridade continue com as pessoas.",
-     "quando": "27/12, 9.474 reações: o mais popular desta lista",
-     "fontes": [
-      {
-       "nome": "Ver post",
-       "url": "https://www.linkedin.com/posts/satyanadella_a-golden-age-for-the-living-ive-been-reading-activity-7542977093437964288-cA8a"
+       "url": "https://www.linkedin.com/posts/emollick_gartner-put-out-this-very-weird-hype-cycle-activity-7543334366932955136-7k8Z"
       }
      ]
     }
