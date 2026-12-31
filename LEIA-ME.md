@@ -4,7 +4,7 @@ Aplicativo de notícias para Android, instalado pelo navegador. Sem servidor pr�
 
 | Pasta | O que tem |
 |---|---|
-| `docs/` | O aplicativo. É só esta pasta que vai para a internet. |
+| `docs/` | O aplicativo. É a pasta que a hospedagem publica como site (o projeto inteiro é público no GitHub). |
 | `docs/dados/` | Uma edição por dia (`AAAA-MM-DD.json`) e a lista `edicoes.json`. |
 | `ferramentas/validar.mjs` | Confere as edições e recria a lista. Recusa edição com erro. |
 | `ferramentas/servidor.mjs` | Abre o aplicativo neste computador, em http://localhost:8765. |
