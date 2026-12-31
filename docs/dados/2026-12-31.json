@@ -1,6 +1,6 @@
 {
  "data": "2026-12-31",
- "hora": "19h50",
+ "hora": "19h30",
  "titulo": "IA sob ataque e petróleo em alta na virada do ano",
  "essencial": [
   {
@@ -81,7 +81,7 @@
     },
     {
      "titulo": "Microsoft aposta em modelos próprios mais baratos",
-     "texto": "A empresa diz que seu modelo de código chega a 98% do desempenho do GPT-6.1 Sol por cerca de 40% do preço.",
+     "texto": "A empresa diz que seu modelo de código teve 98% do desempenho do GPT-6.1 Sol em testes, por cerca de 40% do preço.",
      "impacto": {
       "rotulo": "Por que importa",
       "texto": "ganha quem consegue trocar de modelo com facilidade. O número é da própria Microsoft."
@@ -96,7 +96,7 @@
     },
     {
      "titulo": "Google pode igualar a Nvidia em volume de chips",
-     "texto": "Fontes anônimas disseram à Reuters que o Google espera produzir em 2027 quase tantos chips de IA quanto a Nvidia. A Alphabet não comentou.",
+     "texto": "Fontes anônimas disseram à Reuters que a produção de chips de IA do Google deve ficar próxima à da Nvidia em 2027. A Alphabet não quis comentar.",
      "impacto": {
       "rotulo": "Por que importa",
       "texto": "mais concorrência pode aliviar preço e fila na nuvem."
@@ -175,7 +175,7 @@
    "itens": [
     {
      "titulo": "Receita acaba com redutor do INSS em obra de pessoa física",
-     "texto": "Deixa de valer o fator de ajuste, que dava a obra por regularizada quando o declarado chegava a 50% da mão de obra apurada (até 350 m²) ou 70% (maiores). A isenção até 70 m² continua.",
+     "texto": "Deixa de valer em 1º de janeiro o fator de ajuste, que beneficiava obras com um percentual mínimo de mão de obra declarada. A mudança está na Instrução Normativa 2.349.",
      "impacto": {
       "rotulo": "Na prática",
       "texto": "revise o custo de regularização nos orçamentos para pessoa física; o valor a pagar pode subir."
@@ -261,7 +261,7 @@
     {
      "nome": "Selic",
      "valor": "13,75%",
-     "detalhe": "mantida em 9/12, 0,00 p.p."
+     "detalhe": "mantida em 9/12"
     },
     {
      "nome": "Brent, março",
@@ -428,7 +428,7 @@
   },
   {
    "quando": "4 jan",
-   "texto": "Começam as novas condições do Minha Casa, Minha Vida com FGTS, com juros menores em parte das faixas 3 e 4.",
+   "texto": "Começam as novas condições do Minha Casa, Minha Vida com FGTS, com juros menores para parte da classe média.",
    "fontes": [
     {
      "nome": "InfoMoney",

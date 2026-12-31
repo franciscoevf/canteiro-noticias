@@ -19,7 +19,12 @@ Cada destaque de `essencial` tem `texto` e `noticia` (o título exato da notíci
 
 ## Mudança no aplicativo
 
-Ao mudar qualquer arquivo do aplicativo (não as edições em `docs/dados`), aumente o número em `noticias-v2` no `docs/sw.js`. É isso que faz o celular trocar de versão sozinho.
+Ao mudar qualquer arquivo do aplicativo (não as edições em `docs/dados`), aumente o número em `noticias-v3` no `docs/sw.js`. É isso que faz o celular trocar de versão sozinho.
+
+## Exatidão
+
+- `hora` é a hora real de Brasília no momento de publicar (comando `date`), nunca uma estimativa.
+- Todo número precisa aparecer em uma das fontes ligadas à notícia. Se não aparecer, tire o número ou troque a fonte.
 
 ## Critério dos posts do LinkedIn
 
