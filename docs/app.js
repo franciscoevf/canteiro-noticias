@@ -222,5 +222,12 @@ document.addEventListener('visibilitychange', async () => {
   if (document.hidden || !edicoes.length || (location.hash && location.hash !== '#hoje')) return;
   try { const l = await json('dados/edicoes.json'); if (l[0].data !== edicoes[0].data) abrir(); } catch { /* sem internet: mantém a edição aberta */ }
 });
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(console.error);
+// Versão nova do aplicativo: procura ao abrir e ao voltar para a tela, e recarrega sozinho.
+if ('serviceWorker' in navigator) {
+  let tinhaVersao = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (tinhaVersao) location.reload(); tinhaVersao = true; });
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => {
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) r.update().catch(() => {}); });
+  }).catch(console.error);
+}
 abrir();

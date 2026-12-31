@@ -19,7 +19,7 @@ Cada destaque de `essencial` tem `texto` e `noticia` (o título exato da notíci
 
 ## Mudança no aplicativo
 
-Ao mudar a lista de arquivos em `docs/sw.js`, troque também `noticias-v1` por `noticias-v2`, e assim por diante.
+Ao mudar qualquer arquivo do aplicativo (não as edições em `docs/dados`), aumente o número em `noticias-v2` no `docs/sw.js`. É isso que faz o celular trocar de versão sozinho.
 
 ## Critério dos posts do LinkedIn
 
