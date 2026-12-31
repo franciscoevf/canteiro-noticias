@@ -1,9 +1,8 @@
-/* Visual sempre claro. "light dark" avisa ao navegador que o modo escuro já foi tratado aqui, para ele não escurecer a página por conta própria. */
+/* Visual sempre claro. "light dark" avisa ao navegador que o modo escuro já foi tratado aqui, para ele não escurecer a página por conta própria. Não declare "light" em nenhum elemento: isso reativa o escurecimento. */
 :root{color-scheme:light dark;background:#fff;--bg:#fff;--ink:#1b1f24;--soft:#5b636d;--pale:#f4f6f8;--line:#e1e5ea;--cor:#1f5fbf;--tom:#e9f0fb;--sobe:#0a7040;--cai:#b3261e;--barra:#b9c3cf}
 @media(prefers-color-scheme:dark){:root{background:#fff;color:#1b1f24}}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
-body,body *{color-scheme:only light}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Roboto,system-ui,"Segoe UI",sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
 main{padding-bottom:calc(84px + env(safe-area-inset-bottom));outline:0}
 .in{max-width:720px;margin:auto;padding-inline:20px}

@@ -19,7 +19,7 @@ Cada destaque de `essencial` tem `texto` e `noticia` (o título exato da notíci
 
 ## Mudança no aplicativo
 
-Ao mudar qualquer arquivo do aplicativo (não as edições em `docs/dados`), aumente o número em `noticias-v4` no `docs/sw.js`. É isso que faz o celular trocar de versão sozinho.
+Ao mudar qualquer arquivo do aplicativo (não as edições em `docs/dados`), aumente o número em `noticias-v5` no `docs/sw.js` e `VERSAO` no `docs/app.js`. É isso que faz o celular trocar de versão sozinho.
 
 ## Exatidão
 

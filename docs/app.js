@@ -185,7 +185,15 @@ function telaSalvas() {
 }
 
 function telaEdicoes() {
-  tela.replaceChildren(topo('Edições'), el('div', { class: 'in lista' }, edicoes.map(e => el('a', { href: `#edicao-${e.data}` }, el('span', {}, porExtenso(e.data)), el('b', {}, e.titulo)))));
+  tela.replaceChildren(topo('Edições'), el('div', { class: 'in lista' }, edicoes.map(e => el('a', { href: `#edicao-${e.data}` }, el('span', {}, porExtenso(e.data)), el('b', {}, e.titulo)))),
+    el('p', { class: 'in nota' }, sobre()));
+}
+// Ajuda a descobrir problemas de aparelho. Só aparece na tela; nada é enviado.
+const VERSAO = 5; // o mesmo número do cache em sw.js
+function sobre() {
+  const u = navigator.userAgent, m = u.match(/(SamsungBrowser|EdgA?|OPR|Firefox)\/(\d+)/) || u.match(/(Chrome)\/(\d+)/);
+  const nome = m ? `${{ SamsungBrowser: 'Samsung Internet', EdgA: 'Edge', Edg: 'Edge', OPR: 'Opera' }[m[1]] || m[1]} ${m[2]}` : 'navegador não identificado';
+  return `Versão ${VERSAO}, ${nome}, celular no modo ${matchMedia('(prefers-color-scheme: dark)').matches ? 'escuro' : 'claro'}`;
 }
 
 async function abrir() {
