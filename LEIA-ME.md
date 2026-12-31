@@ -21,6 +21,10 @@ Cada destaque de `essencial` tem `texto` e `noticia` (o título exato da notíci
 
 Ao mudar qualquer arquivo do aplicativo (não as edições em `docs/dados`), aumente o número em `noticias-v9` no `docs/sw.js` e `VERSAO` no `docs/app.js`. É isso que faz o celular trocar de versão sozinho.
 
+## Manchete
+
+A manchete (`titulo`) traz um fato só, o mais importante do dia, com verbo e em até 10 palavras. Não junte assuntos com "e": os outros já aparecem em `essencial`. O fato precisa ser uma notícia da edição e o primeiro item de `essencial`. Sem exagero, sem pergunta e sem afirmar mais do que a fonte confirma.
+
 ## Exatidão
 
 - `hora` é a hora real de Brasília no momento de publicar (comando `date`), nunca uma estimativa.
