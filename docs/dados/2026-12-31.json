@@ -1,11 +1,11 @@
 {
  "data": "2026-12-31",
- "hora": "19h30",
- "titulo": "Anthropic também foi alvo de tentativa de invasão",
+ "hora": "21h49",
+ "titulo": "EUA cobram pressa na troca de criptografia ameaçada pela IA",
  "essencial": [
   {
-   "texto": "Depois do Google, a Anthropic também sofreu tentativa de invasão e diz que não foi comprometida.",
-   "noticia": "Anthropic também foi alvo de tentativa de invasão"
+   "texto": "Agências dos EUA pedem pressa para trocar algoritmos de criptografia ameaçados por descobertas de laboratórios de IA.",
+   "noticia": "EUA cobram pressa na troca de criptografia ameaçada pela IA"
   },
   {
    "texto": "A partir de 1º de janeiro, acaba o fator de ajuste que podia reduzir o INSS de obra de pessoa física.",
@@ -23,30 +23,91 @@
    "curto": "IA",
    "itens": [
     {
-     "titulo": "Anthropic também foi alvo de tentativa de invasão",
-     "texto": "Uma fonte disse à Reuters que nada foi levado, e o presidente da empresa, Dario Amodei, admite que há sorte em escapar. Dias antes, um invasor copiou código de dois modelos Gemini 4 em um ambiente de testes do Google.",
+     "titulo": "EUA cobram pressa na troca de criptografia ameaçada pela IA",
+     "texto": "Após descobertas de laboratórios de IA, agências americanas pedem ação imediata para DSA e alguns métodos menos comuns. P-256 e Ed25519, muito usados na web e em chaves de acesso, vêm em seguida; o órgão de padrões NIST os proíbe após 2027.",
      "impacto": {
       "rotulo": "Por que importa",
-      "texto": "laboratórios de IA viraram alvo. Proteja credenciais e ambientes de teste como os de produção."
+      "texto": "mapeie onde seu software usa esses algoritmos e planeje a troca."
      },
      "quando": "30/12",
      "fontes": [
       {
-       "nome": "Reuters, via Investing.com",
-       "url": "https://www.investing.com/news/stock-market-news/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-5107714"
+       "nome": "CISA",
+       "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography"
       },
       {
-       "nome": "Google",
-       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+       "nome": "NIST",
+       "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
+      },
+      {
+       "nome": "Nextgov",
+       "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/"
+      }
+     ]
+    },
+    {
+     "titulo": "Falha no Codex enviou código local à OpenAI",
+     "texto": "O aplicativo de programação mandou alterações não publicadas, inclusive arquivos novos, mesmo com a coleta de dados desligada. A OpenAI atribui a um erro de junho, diz que não usou o material e desativou o recurso.",
+     "impacto": {
+      "rotulo": "Por que importa",
+      "texto": "se usou o aplicativo desde junho, troque senhas que estivessem em arquivos não ignorados pelo Git."
+     },
+     "quando": "31/12",
+     "fontes": [
+      {
+       "nome": "Unite.AI",
+       "url": "https://www.unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads/"
+      },
+      {
+       "nome": "MLQ News",
+       "url": "https://mlq.ai/news/openai-confirms-june-bug-caused-codex-app-to-upload-local-code-changes-disables-feature/"
+      }
+     ]
+    },
+    {
+     "titulo": "Usuários processam a Anthropic por varredura oculta",
+     "texto": "A ação diz que o Claude Desktop examinou computadores sem pedir permissão. A empresa afirma que testou, de 15 a 27/12, uma forma de achar contas falsas, sem ler conversas nem documentos. A Justiça ainda não decidiu nada.",
+     "impacto": {
+      "rotulo": "Por que importa",
+      "texto": "assistentes instalados têm acesso amplo à máquina. Revise o que roda em computadores da empresa."
+     },
+     "quando": "30/12",
+     "fontes": [
+      {
+       "nome": "Notebookcheck",
+       "url": "https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html"
+      },
+      {
+       "nome": "Tom's Hardware",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27"
+      }
+     ]
+    },
+    {
+     "titulo": "Grok 5 chega em teste com preço agressivo",
+     "texto": "O modelo da SpaceXSI custa US$ 2 por milhão de tokens de entrada e US$ 6 de saída, com 50% de desconto no teste. No índice da Artificial Analysis fez 60 pontos, atrás do Claude Opus 5.6 (65) e do GPT-6.3 Astra (61).",
+     "impacto": {
+      "rotulo": "Por que importa",
+      "texto": "vale testar em programação pelo custo. Meça nas suas próprias tarefas."
+     },
+     "quando": "31/12",
+     "fontes": [
+      {
+       "nome": "SpaceXSI",
+       "url": "https://spacexsi.com/news/grok-5"
+      },
+      {
+       "nome": "SiliconANGLE",
+       "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests"
       }
      ]
     },
     {
      "titulo": "EUA endurecem venda de chips de IA à China",
-     "texto": "Trump disse que não vai assinar nem vetar o projeto, que assim vira lei em 1º de janeiro. O texto barra os chips Blackwell, da Nvidia, e exige proteção contra desvios; a China promete reagir.",
+     "texto": "Trump não vai assinar nem vetar o projeto, que vira lei em 1º de janeiro. O texto barra a venda dos chips Blackwell, da Nvidia, à China, que promete reagir.",
      "impacto": {
       "rotulo": "Por que importa",
-      "texto": "uma retaliação com terras raras pode afetar o preço e a oferta de equipamentos."
+      "texto": "uma retaliação chinesa pode afetar o preço e a oferta de equipamentos."
      },
      "quando": "vale em 1º/1",
      "fontes": [
@@ -57,55 +118,6 @@
       {
        "nome": "CNBC",
        "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html"
-      }
-     ]
-    },
-    {
-     "titulo": "Musk diz que disputa sobre uso do Claude acabou",
-     "texto": "O New York Times relatou que a SpaceX usou o Claude, da Anthropic, para melhorar o Grok. Musk diz que o volume foi irrelevante e que o acesso, cortado por alguns dias, voltou; é a versão dele.",
-     "impacto": {
-      "rotulo": "Por que importa",
-      "texto": "usar respostas de um modelo para treinar outro (destilação) pode violar o contrato do fornecedor."
-     },
-     "quando": "31/12",
-     "fontes": [
-      {
-       "nome": "The Hill",
-       "url": "https://thehill.com/business/6309133-musk-says-spacex-anthropic-dispute-resolved-after-cut-off/"
-      },
-      {
-       "nome": "Reuters, via Claims Journal",
-       "url": "https://www.claimsjournal.com/news/national/2026/12/31/342098.htm"
-      }
-     ]
-    },
-    {
-     "titulo": "Microsoft aposta em modelos próprios mais baratos",
-     "texto": "A empresa diz que seu modelo de código teve 98% do desempenho do GPT-6.1 Sol em testes, por cerca de 40% do preço.",
-     "impacto": {
-      "rotulo": "Por que importa",
-      "texto": "ganha quem consegue trocar de modelo com facilidade. O número é da própria Microsoft."
-     },
-     "quando": "30/12",
-     "fontes": [
-      {
-       "nome": "Microsoft AI",
-       "url": "https://microsoft.ai/news/mai-2026-year-in-review/"
-      }
-     ]
-    },
-    {
-     "titulo": "Google pode igualar a Nvidia em volume de chips",
-     "texto": "Fontes anônimas disseram à Reuters que a produção de chips de IA do Google deve ficar próxima à da Nvidia em 2027. A Alphabet não quis comentar.",
-     "impacto": {
-      "rotulo": "Por que importa",
-      "texto": "mais concorrência pode aliviar preço e fila na nuvem."
-     },
-     "quando": "30/12",
-     "fontes": [
-      {
-       "nome": "24/7 Wall St., via AOL",
-       "url": "https://www.aol.com/articles/google-now-expects-build-many-145239000.html"
       }
      ]
     }
@@ -224,7 +236,7 @@
     },
     {
      "titulo": "Cobre dispara com tarifa dos Estados Unidos",
-     "texto": "Os EUA vão cobrar 15% sobre o cobre refinado importado a partir de 1º de janeiro, e 30% em 2028. Em Londres, o metal chegou a subir cerca de 8%.",
+     "texto": "Os EUA vão cobrar 15% sobre o cobre refinado importado a partir de 1º de janeiro, e 30% em 2028. Em Londres, o metal subiu até 9%.",
      "impacto": {
       "rotulo": "Na prática",
       "texto": "fios e cabos podem encarecer aqui. Cheque a validade das cotações de elétrica."
@@ -289,7 +301,7 @@
    "itens": [
     {
      "titulo": "Risco de ataque ao Irã faz o petróleo saltar",
-     "texto": "O Brent disparou após o New York Times relatar que Trump avalia novos ataques de grande escala, sem decisão tomada. No ano, a alta foi de 48,4%.",
+     "texto": "O Brent disparou após o New York Times relatar que Trump avalia novos ataques, sem decisão tomada. No ano, subiu 48,4%.",
      "impacto": {
       "rotulo": "Para o pequeno empresário",
       "texto": "diesel, frete e asfalto podem subir. Evite preço longo sem cláusula de reajuste."
@@ -368,27 +380,27 @@
    "indicadores": [
     {
      "nome": "Bitcoin",
-     "valor": "US$ 49.044",
-     "detalhe": "−1,81% no dia"
+     "valor": "US$ 49.167",
+     "detalhe": "−1,57% no dia"
     },
     {
      "nome": "Ethereum",
-     "valor": "US$ 1.579",
-     "detalhe": "−0,95% no dia"
+     "valor": "US$ 1.595",
+     "detalhe": "+0,05% no dia"
     },
     {
      "nome": "Solana",
-     "valor": "US$ 59,09",
-     "detalhe": "−2,09% no dia"
+     "valor": "US$ 59,82",
+     "detalhe": "−0,88% no dia"
     },
     {
      "nome": "XRP",
-     "valor": "US$ 0,737",
-     "detalhe": "−2,60% no dia"
+     "valor": "US$ 0,740",
+     "detalhe": "−2,22% no dia"
     }
    ],
    "nota": {
-    "texto": "Cotações de 31/12 às 15h45 de Brasília; variação desde 21h de 30/12.",
+    "texto": "Cotações de 31/12 às 21h46 de Brasília; variação desde 21h de 30/12.",
     "fontes": [
      {
       "nome": "Massive",
@@ -398,17 +410,17 @@
    },
    "itens": [
     {
-     "titulo": "Bitcoin passa de US$ 51 mil e devolve o ganho",
-     "texto": "A moeda chegou a US$ 51.277 na madrugada e depois recuou. Mesmo com o repique, 2026 termina em forte queda.",
+     "titulo": "Bitcoin perde os US$ 50 mil no último dia do ano",
+     "texto": "Pela manhã, a moeda era negociada a US$ 50.823 e depois recuou. Naquele momento, já valia cerca de 42% menos que um ano antes.",
      "quando": "31/12",
      "fontes": [
       {
-       "nome": "FXStreet",
-       "url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-ripple-relief-rebound-builds-strength-202612311053"
-      },
-      {
        "nome": "Fortune",
        "url": "https://fortune.com/article/price-of-bitcoin-12-31-2026/"
+      },
+      {
+       "nome": "Massive",
+       "url": "https://massive.com/quote/crypto"
       }
      ]
     }
