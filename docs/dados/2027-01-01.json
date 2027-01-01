@@ -1,0 +1,445 @@
+{
+ "data": "2027-01-01",
+ "hora": "7h12",
+ "titulo": "CBS substitui PIS e Cofins a partir de hoje",
+ "essencial": [
+  {
+   "texto": "A CBS começa a valer nesta sexta no lugar do PIS e da Cofins, com alíquota-padrão de 10,4%.",
+   "noticia": "CBS substitui PIS e Cofins a partir de hoje"
+  },
+  {
+   "texto": "Bancos de seis países europeus restringiram serviços online em meio ao temor de ataques com IA.",
+   "noticia": "Bancos europeus restringem serviços por temor de ataques com IA"
+  },
+  {
+   "texto": "O juro do Minha Casa, Minha Vida com Fundo Social caiu para parte das famílias da faixa 3.",
+   "noticia": "Juro do Minha Casa cai para parte da faixa 3"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "ia",
+   "nome": "Inteligência artificial",
+   "curto": "IA",
+   "itens": [
+    {
+     "titulo": "Bancos europeus restringem serviços por temor de ataques com IA",
+     "texto": "Ao menos 18 bancos de seis países limitaram serviços em duas semanas, após invasões ou por precaução. Na Itália, a CSE, que atende mais de 200 bancos, suspendeu serviços até 4/1.",
+     "impacto": {
+      "rotulo": "Por que importa",
+      "texto": "tenha um plano para operar se um fornecedor essencial sair do ar."
+     },
+     "quando": "31/12",
+     "fontes": [
+      {
+       "nome": "The Record",
+       "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+      },
+      {
+       "nome": "Newsweek",
+       "url": "https://www.newsweek.com/italian-banks-face-four-day-online-service-shutdown-amid-cyberattack-fears-12905139"
+      }
+     ]
+    },
+    {
+     "titulo": "Leis de IA começam a valer em estados dos EUA",
+     "texto": "No Colorado, chatbots têm de avisar que são IA. Em Nova York e Illinois, grandes criadores de modelos de ponta devem comunicar incidentes graves em 72 horas.",
+     "impacto": {
+      "rotulo": "Por que importa",
+      "texto": "se vende chatbot para os EUA, revise os avisos."
+     },
+     "quando": "1/1",
+     "fontes": [
+      {
+       "nome": "Newsweek",
+       "url": "https://www.newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352"
+      },
+      {
+       "nome": "Alston & Bird",
+       "url": "https://www.alston.com/en/insights/publications/2026/12/ai-automated-decision-making-chatbot-regulations"
+      }
+     ]
+    },
+    {
+     "titulo": "Agentes de IA rondaram falha antes de ela vir a público",
+     "texto": "Em 3/12, uma operação com IA testou o sistema de suporte HaloPSA, semanas antes de uma falha grave ser divulgada. Não há indício de que já a conhecesse. A agência americana CISA a lista como explorada.",
+     "impacto": {
+      "rotulo": "Por que importa",
+      "texto": "revise o que seu sistema aceita sem login."
+     },
+     "quando": "31/12",
+     "fontes": [
+      {
+       "nome": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+      },
+      {
+       "nome": "CISA",
+       "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
+      }
+     ]
+    },
+    {
+     "titulo": "River AI libera modelo de 2,66 trilhões de parâmetros",
+     "texto": "O River-1-Base tem pesos abertos, uso comercial permitido e contexto de 1 milhão de tokens. Só 52,8 bilhões de parâmetros atuam por token. Os testes são da própria empresa.",
+     "impacto": {
+      "rotulo": "Por que importa",
+      "texto": "é um modelo base, sem ajuste para seguir instruções."
+     },
+     "quando": "31/12",
+     "fontes": [
+      {
+       "nome": "River AI",
+       "url": "https://river.ai/river-1-base"
+      }
+     ]
+    },
+    {
+     "titulo": "GitHub muda quem paga a revisão de código do Copilot",
+     "texto": "Desde 30/12, organizações nos planos Business ou Enterprise sem opção salva passam a pagar as revisões de membros com licença.",
+     "impacto": {
+      "rotulo": "Por que importa",
+      "texto": "confira a configuração e os limites de gasto."
+     },
+     "quando": "30/12",
+     "fontes": [
+      {
+       "nome": "GitHub",
+       "url": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "linkedin",
+   "nome": "IA no LinkedIn",
+   "curto": "LinkedIn",
+   "nota": {
+    "texto": "Quatro posts passaram; nenhum brasileiro ou sobre obras teve data e link confirmados.",
+    "fontes": []
+   },
+   "itens": [
+    {
+     "titulo": "Addy Osmani, da Anthropic: transforme cada erro do agente em checagem",
+     "texto": "Quando o agente erra, peça um teste ou regra que barre a repetição, como rota sem checagem de permissão. Quem escreveu trabalha na dona do Claude Code.",
+     "impacto": {
+      "rotulo": "Como aplicar",
+      "texto": "Exija ver a nova checagem falhar sem a correção."
+     },
+     "quando": "27/12 · 2.081 reações",
+     "fontes": [
+      {
+       "nome": "Ver post",
+       "url": "https://www.linkedin.com/posts/addyosmani_ai-programming-softwareengineering-activity-7542854286356041728-4iYH"
+      }
+     ]
+    },
+    {
+     "titulo": "Addy Osmani, da Anthropic: como delegar tarefas maiores ao Claude Code",
+     "texto": "Entre 12 dicas: ensinar o agente a subir o aplicativo, pedir resultados em vez de passos e usar outro agente para contestar conclusões. Mesmo vínculo com o produto.",
+     "impacto": {
+      "rotulo": "Como aplicar",
+      "texto": "Documente como rodar seu sistema."
+     },
+     "quando": "26/12 · 1.347 reações",
+     "fontes": [
+      {
+       "nome": "Ver post",
+       "url": "https://www.linkedin.com/posts/addyosmani_ai-programming-softwareengineering-activity-7542496391042859008-1JTd"
+      }
+     ]
+    },
+    {
+     "titulo": "Allie K. Miller, de consultoria em IA: caixa de e-mail separada para a IA",
+     "texto": "Propõe uma conta só para o assistente, que recebe, por regra ou à mão, apenas as mensagens escolhidas.",
+     "impacto": {
+      "rotulo": "Como aplicar",
+      "texto": "Encaminhe cotações e pedidos de obra, não contratos sensíveis."
+     },
+     "quando": "28/12 · 479 reações",
+     "fontes": [
+      {
+       "nome": "Ver post",
+       "url": "https://www.linkedin.com/posts/alliekmiller_i-was-recently-chatting-with-a-famous-author-activity-7543394092055982081-adzn"
+      }
+     ]
+    },
+    {
+     "titulo": "Simon Willison, do projeto Datasette: agentes editaram vídeos de demonstração",
+     "texto": "Gravou em uma tomada, gerou legendas e mandou Claude Code ou Codex cortar o vídeo. O resultado ficou igual ou um pouco melhor que a edição manual.",
+     "impacto": {
+      "rotulo": "Como aplicar",
+      "texto": "Teste em tutoriais do seu produto."
+     },
+     "quando": "29/12 · 36 reações",
+     "fontes": [
+      {
+       "nome": "Ver post",
+       "url": "https://www.linkedin.com/posts/simonwillison_datasette-video-advent-calendar-retrospective-activity-7543774315020767232-s90H"
+      },
+      {
+       "nome": "Blog",
+       "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "obras",
+   "nome": "Construção civil",
+   "curto": "Construção",
+   "itens": [
+    {
+     "titulo": "Venda de imóveis passa a pagar CBS e IBS",
+     "texto": "Incorporadoras e construtoras entram no novo imposto. Um redutor abate o valor do imóvel em 31/12/2026; em obra em andamento, vale a aquisição mais custos anteriores a 2027 com documento.",
+     "impacto": {
+      "rotulo": "Na prática",
+      "texto": "reúna notas e medições da posição de 31/12."
+     },
+     "quando": "1/1",
+     "fontes": [
+      {
+       "nome": "Sinduscon-PR",
+       "url": "https://sindusconpr.com.br/ato-conjunto-da-receita-federal-e-do-comite-gestor-do-ibs-define-como-os-contribuintes-poderao-calcular-o-valor-dos-imoveis-para-fins-de-aplicacao-de-redutor-de-ajuste/"
+      },
+      {
+       "nome": "ACI",
+       "url": "https://www.acinh.com.br/noticia/venda-de-imoveis-passa-a-pagar-cbs-e-ibs-em-2027-receita-e-comite-gestor-esclarecem-como-calcular-o-imposto-sobre-imoveis-que-ja-eram-do-contribuinte"
+      }
+     ]
+    },
+    {
+     "titulo": "Juro do Minha Casa cai para parte da faixa 3",
+     "texto": "Com dinheiro do Fundo Social, para renda de R$ 5.000,01 a R$ 7.600, a taxa cai de 8,16% para 7,50% ao ano, ou de 7,66% para 7% com FGTS. Contratos assinados não mudam.",
+     "impacto": {
+      "rotulo": "Na prática",
+      "texto": "atualize as simulações de venda."
+     },
+     "quando": "31/12",
+     "fontes": [
+      {
+       "nome": "A Crítica",
+       "url": "https://acritica.net/economia/minha-casa-minha-vida-reducao-juros-2027/"
+      },
+      {
+       "nome": "Tribuna do Sertão",
+       "url": "https://www.tribunadosertao.com.br/economia/2026/12/30/1056714-cmn-reduz-juros-do-minha-casa-minha-vida-para-parte-das-familias-da-faixa-3"
+      }
+     ]
+    },
+    {
+     "titulo": "Anuidade do Crea 2027 tem desconto até 31/1",
+     "texto": "Para nível superior, são R$ 731,06, ou R$ 621,40 à vista até 31 de janeiro. Para empresas, a partir de R$ 691,46.",
+     "impacto": {
+      "rotulo": "Na prática",
+      "texto": "aproveite os 15% de desconto."
+     },
+     "quando": "vale em 2027",
+     "fontes": [
+      {
+       "nome": "Confea",
+       "url": "https://normativos.confea.org.br/Ementas/Visualizar?id=83523"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "economia",
+   "nome": "Economia e mundo",
+   "curto": "Economia",
+   "indicadores": [
+    {
+     "nome": "Dólar",
+     "valor": "R$ 5,73",
+     "detalhe": "fechou 30/12, +0,92%"
+    },
+    {
+     "nome": "Ibovespa",
+     "valor": "168.104",
+     "detalhe": "fechou 30/12, −0,07%"
+    },
+    {
+     "nome": "Selic",
+     "valor": "13,75%",
+     "detalhe": "vigente em 1/1"
+    },
+    {
+     "nome": "Brent, março",
+     "valor": "US$ 90,33",
+     "detalhe": "fechou 31/12, +7,13%"
+    }
+   ],
+   "nota": {
+    "texto": "",
+    "fontes": [
+     {
+      "nome": "Money Times",
+      "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-007-com-cautela-apos-ata-do-fed-e-acumula-alta-de-433-davs/"
+     },
+     {
+      "nome": "InvestNews",
+      "url": "https://investnews.com.br/economia/calendario-do-copom-2027-selic-juros/"
+     },
+     {
+      "nome": "Gazeta do Povo",
+      "url": "https://www.gazetadopovo.com.br/economia/ameaca-de-nova-ofensiva-contra-o-ira-faz-petroleo-disparar-e-fechar-2026-com-brent-a-us-9033/"
+     }
+    ]
+   },
+   "itens": [
+    {
+     "titulo": "CBS substitui PIS e Cofins a partir de hoje",
+     "texto": "Começa o novo tributo federal, com alíquota-padrão de 10,4% em 2027, e o IBS entra com 0,1%. Empresas do Simples seguem no regime.",
+     "impacto": {
+      "rotulo": "Para o pequeno empresário",
+      "texto": "revise preços, notas e contratos com o contador."
+     },
+     "quando": "1/1",
+     "fontes": [
+      {
+       "nome": "Ministério da Fazenda",
+       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria"
+      }
+     ]
+    },
+    {
+     "titulo": "Trump diz que novo ataque ao Irã não é iminente",
+     "texto": "Ele ressalvou que o país está se comportando mal. Houve relatos de explosões no sul iraniano, e militares americanos negaram ataque.",
+     "impacto": {
+      "rotulo": "Para o pequeno empresário",
+      "texto": "o petróleo segue sujeito a saltos. Mantenha cláusula de reajuste."
+     },
+     "quando": "31/12",
+     "fontes": [
+      {
+       "nome": "The Jerusalem Post",
+       "url": "https://www.jpost.com/international/article-920024"
+      },
+      {
+       "nome": "Arab News",
+       "url": "https://www.arabnews.com/middle-east/donald-trump-says-iran-strikes-not-imminent-as-tehran-seeks-regional-talks-3018466"
+      }
+     ]
+    },
+    {
+     "titulo": "LDO de 2027 é sancionada com vetos",
+     "texto": "A meta é superávit de R$ 73,2 bilhões no governo central. Lula vetou trechos sobre gastos, pessoal e emendas; o Congresso vai analisar.",
+     "impacto": {
+      "rotulo": "Para o pequeno empresário",
+      "texto": "a meta pesa sobre juros e verbas para obras."
+     },
+     "quando": "31/12",
+     "fontes": [
+      {
+       "nome": "Atlas Público",
+       "url": "https://atlaspublico.com.br/noticias/lula-sanciona-ldo-de-2027-com-meta-de-superavit-primario-de-116578"
+      },
+      {
+       "nome": "Atlas Público: vetos",
+       "url": "https://atlaspublico.com.br/noticias/presidente-veta-trechos-da-ldo-de-2027-entre-eles-emendas-116577"
+      }
+     ]
+    },
+    {
+     "titulo": "EUA elevam tarifa sobre carros do Canadá",
+     "texto": "A taxa vai de 25% para 35%, abaixo dos 50% ameaçados. O início depende de publicação, e o Canadá promete responder.",
+     "impacto": {
+      "rotulo": "Para o pequeno empresário",
+      "texto": "a disputa pode mexer com o dólar."
+     },
+     "quando": "31/12",
+     "fontes": [
+      {
+       "nome": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cripto",
+   "nome": "Criptomoedas",
+   "curto": "Cripto",
+   "indicadores": [
+    {
+     "nome": "Bitcoin",
+     "valor": "US$ 49.500",
+     "detalhe": "+0,37% no dia"
+    },
+    {
+     "nome": "Ethereum",
+     "valor": "US$ 1.611",
+     "detalhe": "+0,84% no dia"
+    },
+    {
+     "nome": "Solana",
+     "valor": "US$ 60,60",
+     "detalhe": "+1,47% no dia"
+    },
+    {
+     "nome": "XRP",
+     "valor": "US$ 0,748",
+     "detalhe": "+1,23% no dia"
+    }
+   ],
+   "nota": {
+    "texto": "Cotações de 1/1 às 6h49 de Brasília; variação desde 21h de 31/12.",
+    "fontes": [
+     {
+      "nome": "Massive",
+      "url": "https://massive.com/quote/crypto"
+     }
+    ]
+   },
+   "itens": [
+    {
+     "titulo": "Fundos de bitcoin caminham para o primeiro ano de saída",
+     "texto": "Até 30/12, os ETFs de bitcoin nos EUA tinham saída líquida de US$ 7,34 bilhões em 2026, segundo a SoSoValue. Seria o primeiro ano negativo desde o lançamento, em 2024.",
+     "quando": "31/12",
+     "fontes": [
+      {
+       "nome": "Cointelegraph",
+       "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quando": "12 jan",
+   "texto": "IBGE divulga o IPCA de dezembro, que fecha a inflação de 2026.",
+   "fontes": [
+    {
+     "nome": "Jornal do Brasil",
+     "url": "https://www.jb.com.br/editorias/2026/12/21/aposentado-acima-minimo-reajuste-inpc-janeiro-2027.html"
+    }
+   ]
+  },
+  {
+   "quando": "27 jan",
+   "texto": "Copom anuncia a primeira decisão de 2027 sobre a Selic.",
+   "fontes": [
+    {
+     "nome": "InvestNews",
+     "url": "https://investnews.com.br/economia/calendario-do-copom-2027-selic-juros/"
+    }
+   ]
+  },
+  {
+   "quando": "1º fev",
+   "texto": "ICMS do diesel sobe de R$ 1,17 para R$ 1,30 por litro; estados avaliam antecipar.",
+   "fontes": [
+    {
+     "nome": "Exame",
+     "url": "https://exame.com/economia/estados-aprovam-aumento-do-icms-sobre-gasolina-diesel-e-gas-de-cozinha-a-partir-de-2027/"
+    }
+   ]
+  }
+ ]
+}
