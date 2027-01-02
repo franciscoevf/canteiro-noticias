@@ -1,0 +1,460 @@
+{
+ "data": "2027-01-02",
+ "hora": "7h14",
+ "titulo": "EUA e Israel voltam a bombardear o Irã",
+ "essencial": [
+  {
+   "texto": "EUA e Israel retomaram na noite de sexta os bombardeios ao Irã, que respondeu com mísseis.",
+   "noticia": "EUA e Israel voltam a bombardear o Irã"
+  },
+  {
+   "texto": "Erramos ontem: a cobrança da CBS foi adiada para 1º de março, e PIS e Cofins seguem até 28/2.",
+   "noticia": "Correção: CBS só será cobrada a partir de março"
+  },
+  {
+   "texto": "O Google dobrou em 1º de janeiro o preço de API do Gemini 3.8 Flash e do 3.6 Flash.",
+   "noticia": "Google dobra o preço de dois modelos Gemini"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "ia",
+   "nome": "Inteligência artificial",
+   "curto": "IA",
+   "itens": [
+    {
+     "titulo": "Google dobra o preço de dois modelos Gemini",
+     "texto": "No Gemini 3.8 Flash e no 3.6 Flash, o milhão de tokens passou de US$ 0,75 para US$ 1,50 na entrada e de US$ 3,75 para US$ 7,50 na saída.",
+     "impacto": {
+      "rotulo": "Por que importa",
+      "texto": "refaça o custo por usuário do seu produto."
+     },
+     "quando": "1/1",
+     "fontes": [
+      {
+       "nome": "Google",
+       "url": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+     ]
+    },
+    {
+     "titulo": "Anthropic enviou títulos de conversas a terceiro",
+     "texto": "A empresa diz que mandou sem querer títulos de chats do Claude à Sift, que detecta fraudes, e, em casos limitados, a localização no celular. Conversas completas e a API ficaram fora.",
+     "impacto": {
+      "rotulo": "Por que importa",
+      "texto": "títulos podem repetir o pedido; atualize os aplicativos."
+     },
+     "quando": "31/12",
+     "fontes": [
+      {
+       "nome": "Anthropic",
+       "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+      },
+      {
+       "nome": "Engadget",
+       "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/"
+      }
+     ]
+    },
+    {
+     "titulo": "Líder democrata pede pausa em IA avançada",
+     "texto": "Hakeem Jeffries, que deve presidir a Câmara dos EUA, quer pausar esses modelos até haver garantia de segurança. Não há lei aprovada.",
+     "impacto": {
+      "rotulo": "Por que importa",
+      "texto": "a regulação nos EUA pode endurecer."
+     },
+     "quando": "1/1",
+     "fontes": [
+      {
+       "nome": "Reuters, via Yahoo",
+       "url": "https://www.yahoo.com/news/politics/articles/incoming-us-house-speaker-jeffries-183424753.html"
+      },
+      {
+       "nome": "Newsmax, via Yahoo",
+       "url": "https://www.yahoo.com/news/politics/articles/jeffries-calls-pause-advanced-ai-225520508.html"
+      }
+     ]
+    },
+    {
+     "titulo": "China publica projeto de lei nacional de IA",
+     "texto": "O texto põe obrigações maiores sobre sistemas de IA considerados críticos, como testes e avaliação de impacto, e trata de agentes. Recebe comentários até 29/1 e ainda não vale.",
+     "impacto": {
+      "rotulo": "Por que importa",
+      "texto": "pode virar exigência para quem vende na China."
+     },
+     "quando": "31/12",
+     "fontes": [
+      {
+       "nome": "NPC Observer",
+       "url": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/"
+      },
+      {
+       "nome": "Reuters, via Yahoo",
+       "url": "https://finance.yahoo.com/news/china-submits-draft-ai-bill-022846591.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Chips puxam recorde de exportações da Coreia",
+     "texto": "As vendas externas de semicondutores chegaram a US$ 74,45 bilhões em dezembro, alta de 258% em um ano, mais da metade do total do país.",
+     "impacto": {
+      "rotulo": "Por que importa",
+      "texto": "a demanda de IA por chips segue muito forte."
+     },
+     "quando": "1/1",
+     "fontes": [
+      {
+       "nome": "Korea JoongAng Daily",
+       "url": "https://www.koreajoongangdaily.com/business/chip-boom-drives-korea-exports-to-record-1413-billion-in-december/13049874"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "linkedin",
+   "nome": "IA no LinkedIn",
+   "curto": "LinkedIn",
+   "nota": {
+    "texto": "Quatro posts passaram; nenhum brasileiro ou sobre obras teve data e link confirmados.",
+    "fontes": []
+   },
+   "itens": [
+    {
+     "titulo": "Jason Lemkin, da SaaStr: um agente para cobrar atrasados",
+     "texto": "A SaaStr opera com 3 pessoas e 21 agentes (eram 30). Segundo ele, as faturas atrasadas caíram de 56% para 8%, sem detalhar a medição. Ele vende eventos.",
+     "impacto": {
+      "rotulo": "Como aplicar",
+      "texto": "Comece por uma tarefa repetitiva e mensurável, como cobrança."
+     },
+     "quando": "31/12 · 127 reações",
+     "fontes": [
+      {
+       "nome": "Ver post",
+       "url": "https://www.linkedin.com/posts/jasonmlemkin_2026-was-a-big-year-for-saastr-ai-revenue-activity-7544556847782043648-5NeI"
+      }
+     ]
+    },
+    {
+     "titulo": "Tomasz Tunguz, investidor: modelo na nuvem planeja, local executa",
+     "texto": "Com agentes em seus computadores, 73% dos tokens da semana rodaram localmente e 457 de 506 pull requests (pedidos de mudança no código) foram aceitos. Volume não mede qualidade.",
+     "impacto": {
+      "rotulo": "Como aplicar",
+      "texto": "Encurte conversas longas e transforme rotinas em instruções reutilizáveis."
+     },
+     "quando": "28/12 · 69 reações",
+     "fontes": [
+      {
+       "nome": "Ver post",
+       "url": "https://www.linkedin.com/posts/tomasztunguz_a-billion-tokens-in-a-backpack-activity-7543372442153566208-bcEl"
+      },
+      {
+       "nome": "Blog",
+       "url": "https://www.tomtunguz.com/tokenmaxxing-local-first/index.md"
+      }
+     ]
+    },
+    {
+     "titulo": "Paul Iusztin, engenheiro de IA: automatize a avaliação das respostas",
+     "texto": "Revise saídas à mão, agrupe os erros em categorias e use agentes de código para medir cada falha e testar correções. Ele vende cursos e livro.",
+     "impacto": {
+      "rotulo": "Como aplicar",
+      "texto": "Guarde também exemplos bons, para a checagem não reprovar acertos."
+     },
+     "quando": "29/12 · 56 reações",
+     "fontes": [
+      {
+       "nome": "Ver post",
+       "url": "https://www.linkedin.com/posts/pauliusztin_dont-go-into-2027-without-knowing-how-to-activity-7543669751982665729-hBw3"
+      }
+     ]
+    },
+    {
+     "titulo": "Jerry Liu, da LlamaIndex: agentes param antes de terminar",
+     "texto": "No teste dele com tarefas de escritório de vários dias, o Claude Opus 5.6 parou cedo em 14 dias de tarefa, ante 6 do GPT-6.3 Astra. Liu dirige uma empresa de IA para documentos.",
+     "impacto": {
+      "rotulo": "Como aplicar",
+      "texto": "Teste a tarefa inteira e defina quando o agente pede aprovação."
+     },
+     "quando": "1/1 · 14 reações",
+     "fontes": [
+      {
+       "nome": "Ver post",
+       "url": "https://www.linkedin.com/posts/jerry-liu-64390071_happy-new-year-one-of-the-most-important-activity-7544805732450308097-2use"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "obras",
+   "nome": "Construção civil",
+   "curto": "Construção",
+   "itens": [
+    {
+     "titulo": "Construção deve crescer 1,2% em 2027",
+     "texto": "SindusCon-SP e FGV Ibre preveem alta de 1,5% na construção formal e 0,5% na informal. Pesam juros, falta de gente e custos maiores.",
+     "impacto": {
+      "rotulo": "Na prática",
+      "texto": "planeje um ano de pouca expansão e disputa por equipes."
+     },
+     "quando": "1/1",
+     "fontes": [
+      {
+       "nome": "SindusCon-SP",
+       "url": "https://sindusconsp.com.br/construcao-espera-crescimento-modesto"
+      }
+     ]
+    },
+    {
+     "titulo": "Reoneração da folha avança em 2027",
+     "texto": "Para quem opta pela contribuição sobre a receita, a parcela sobre a folha sobe para 15% e a da receita cai a 40% da alíquota original, 1,8% na construção.",
+     "impacto": {
+      "rotulo": "Na prática",
+      "texto": "refaça a conta antes de optar; a escolha vale o ano todo."
+     },
+     "quando": "vale em 2027",
+     "fontes": [
+      {
+       "nome": "Lei 14.973",
+       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14973.htm"
+      },
+      {
+       "nome": "Sienge",
+       "url": "https://sienge.com.br/blog/desoneracao-da-folha-de-pagamento-na-construcao/"
+      }
+     ]
+    },
+    {
+     "titulo": "LCI nova passa a pagar 5% de Imposto de Renda",
+     "texto": "Vale para títulos emitidos desde 1º de janeiro, como LCI e CRI, que financiam imóveis. A Abrainc, das incorporadoras, estima juros do financiamento 0,7 ponto maiores.",
+     "impacto": {
+      "rotulo": "Na prática",
+      "texto": "revise simulações de venda para a classe média."
+     },
+     "quando": "vale desde 1/1",
+     "fontes": [
+      {
+       "nome": "Portal In",
+       "url": "https://www.portalin.com.br/poder/governo-sanciona-fim-da-isencao-de-lci-e-lca-e-redefine-cenario-dos-investimentos-para-2027/"
+      },
+      {
+       "nome": "Exame",
+       "url": "https://exame.com/mercado-imobiliario/com-ir-de-5-na-lci-financiar-imovel-de-r-375-mil-pode-exigir-renda-de-r-128-mil/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "economia",
+   "nome": "Economia e mundo",
+   "curto": "Economia",
+   "indicadores": [
+    {
+     "nome": "Dólar",
+     "valor": "R$ 5,73",
+     "detalhe": "fechou 30/12, +0,92%"
+    },
+    {
+     "nome": "Ibovespa",
+     "valor": "168.104",
+     "detalhe": "fechou 30/12, −0,07%"
+    },
+    {
+     "nome": "Selic",
+     "valor": "13,75%",
+     "detalhe": "vigente em 2/1"
+    },
+    {
+     "nome": "Brent, março",
+     "valor": "US$ 90,33",
+     "detalhe": "fechou 31/12, +7,13%"
+    }
+   ],
+   "nota": {
+    "texto": "",
+    "fontes": [
+     {
+      "nome": "Money Times",
+      "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-007-com-cautela-apos-ata-do-fed-e-acumula-alta-de-433-davs/"
+     },
+     {
+      "nome": "InvestNews",
+      "url": "https://investnews.com.br/economia/calendario-do-copom-2027-selic-juros/"
+     },
+     {
+      "nome": "Gazeta do Povo",
+      "url": "https://www.gazetadopovo.com.br/economia/ameaca-de-nova-ofensiva-contra-o-ira-faz-petroleo-disparar-e-fechar-2026-com-brent-a-us-9033/"
+     }
+    ]
+   },
+   "itens": [
+    {
+     "titulo": "EUA e Israel voltam a bombardear o Irã",
+     "texto": "Trump descartou negociar e não deu prazo. O Irã atacou Israel e países vizinhos. A situação do líder supremo, Mojtaba Khamenei, alvo de um ataque, não está confirmada.",
+     "impacto": {
+      "rotulo": "Para o pequeno empresário",
+      "texto": "espere petróleo e dólar instáveis quando os mercados abrirem."
+     },
+     "quando": "2/1",
+     "fontes": [
+      {
+       "nome": "NBC News",
+       "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
+      },
+      {
+       "nome": "InfoMoney",
+       "url": "https://www.infomoney.com.br/mundo/trump-descarta-acordo-com-o-ira-e-diz-que-ofensiva-nao-tem-prazo-para-acabar/"
+      }
+     ]
+    },
+    {
+     "titulo": "Irã proíbe petroleiros em terminais do Golfo",
+     "texto": "A Guarda Revolucionária ameaça destruir terminais que descumprirem a ordem, marcada para as 10h30 de hoje, em Brasília.",
+     "impacto": {
+      "rotulo": "Para o pequeno empresário",
+      "texto": "diesel, frete e asfalto podem subir; ponha reajuste nos contratos."
+     },
+     "quando": "2/1",
+     "fontes": [
+      {
+       "nome": "InfoMoney",
+       "url": "https://www.infomoney.com.br/mundo/ira-veta-petroleiros-golfo-ameaca-israel/"
+      }
+     ]
+    },
+    {
+     "titulo": "Correção: CBS só será cobrada a partir de março",
+     "texto": "O STF homologou acordo que adiou a cobrança para 1º de março. Até 28/2 seguem PIS e Cofins; as notas mostram CBS de 10,4% e IBS de 0,1% só como teste, inclusive na venda de imóveis. Falta o plenário.",
+     "impacto": {
+      "rotulo": "Para o pequeno empresário",
+      "texto": "não troque PIS e Cofins pela CBS agora; confirme notas e preços com o contador."
+     },
+     "quando": "desde 24/12",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+      },
+      {
+       "nome": "Migalhas",
+       "url": "https://www.migalhas.com.br/quentes/471035/toffoli-homologa-acordo-e-adia-reforma-tributaria-para-marco-de-2027"
+      }
+     ]
+    },
+    {
+     "titulo": "Salário mínimo de R$ 1.743 entra em vigor",
+     "texto": "O piso subiu R$ 122, ou 7,53%, desde 1º de janeiro. A hora mínima fica em R$ 8,30 e vai a R$ 8,72 em dezembro, com a jornada de 40 horas.",
+     "impacto": {
+      "rotulo": "Para o pequeno empresário",
+      "texto": "atualize folha, encargos e orçamentos."
+     },
+     "quando": "1/1",
+     "fontes": [
+      {
+       "nome": "ISTOÉ Dinheiro",
+       "url": "https://istoedinheiro.com.br/economia-2027-salario-minimo-jornada-reforma-tributaria"
+      },
+      {
+       "nome": "Exame",
+       "url": "https://exame.com/brasil/decreto-de-lula-oficializa-salario-minimo-de-r-1-743-para-2027/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cripto",
+   "nome": "Criptomoedas",
+   "curto": "Cripto",
+   "indicadores": [
+    {
+     "nome": "Bitcoin",
+     "valor": "US$ 46.879",
+     "detalhe": "−0,93% no dia"
+    },
+    {
+     "nome": "Ethereum",
+     "valor": "US$ 1.519",
+     "detalhe": "−1,87% no dia"
+    },
+    {
+     "nome": "Solana",
+     "valor": "US$ 57,37",
+     "detalhe": "−2,03% no dia"
+    },
+    {
+     "nome": "XRP",
+     "valor": "US$ 0,717",
+     "detalhe": "−1,71% no dia"
+    }
+   ],
+   "nota": {
+    "texto": "Cotações de 2/1 às 6h58 de Brasília; variação desde 21h de 1/1.",
+    "fontes": [
+     {
+      "nome": "Massive",
+      "url": "https://massive.com/quote/crypto"
+     }
+    ]
+   },
+   "itens": [
+    {
+     "titulo": "Ataque desvia US$ 10,9 milhões da Relay",
+     "texto": "A Relay, que transfere criptomoedas entre redes, suspendeu o serviço. Diz que o dinheiro de usuários não correu risco; a Revoke.cash recomenda cancelar permissões que não são mais usadas.",
+     "quando": "1/1",
+     "fontes": [
+      {
+       "nome": "crypto.news",
+       "url": "https://crypto.news/relay-hack-revoke-cash-token-approvals/"
+      }
+     ]
+    },
+    {
+     "titulo": "Fundos de bitcoin fecham 2026 no vermelho",
+     "texto": "Os ETFs dos EUA perderam US$ 7,29 bilhões líquidos no ano, o primeiro negativo desde o lançamento, em 2024.",
+     "quando": "1/1",
+     "fontes": [
+      {
+       "nome": "Cointelegraph",
+       "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quando": "4 jan",
+   "texto": "Começam os juros menores do Minha Casa, Minha Vida com FGTS para parte da classe média.",
+   "fontes": [
+    {
+     "nome": "InfoMoney",
+     "url": "https://www.infomoney.com.br/minhas-financas/mcmv-conselho-do-fgts-aprova-corte-de-juros-e-ampliacao-de-limites-de-financiamento/"
+    }
+   ]
+  },
+  {
+   "quando": "5 jan",
+   "texto": "Posse de Lula, com sessão no Congresso às 9h30.",
+   "fontes": [
+    {
+     "nome": "Cenário MT",
+     "url": "https://cenariomt.com.br/cenario-politico/posse-de-lula-em-2027-acontece-pela-primeira-vez-no-dia-5-de-janeiro-com-sessao-pela-manha-e-41-ministerios/"
+    }
+   ]
+  },
+  {
+   "quando": "12 jan",
+   "texto": "IBGE divulga o IPCA de dezembro, que fecha a inflação de 2026.",
+   "fontes": [
+    {
+     "nome": "Jornal do Brasil",
+     "url": "https://www.jb.com.br/editorias/2026/12/21/aposentado-acima-minimo-reajuste-inpc-janeiro-2027.html"
+    }
+   ]
+  }
+ ]
+}
